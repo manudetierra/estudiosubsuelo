@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUBSUELO | Diseño Multimedia — Manu</title>
+  <meta name="description" content="SUBSUELO — Estudio de diseño multimedia radicado en Córdoba, Argentina. Motion graphics, identidades visuales dinámicas, dossiers interactivos y proyectos editoriales.">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Raleway (Principal) & JetBrains Mono (Técnica) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <style>
+    body, h1, h2, h3, h4, h5, h6, button, input, select, textarea, a {
+      font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .hover-lift {
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-4px);
+      border-color: #000000;
+      box-shadow: 0 25px 50px -15px rgba(0, 0, 0, 0.08);
+    }
+    .view-btn.active {
+      background-color: #000000;
+      color: #ffffff;
+    }
+    .fade-in {
+      animation: fadeIn 0.4s ease forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body class="selection:bg-black selection:text-white antialiased overflow-x-hidden bg-white text-zinc-950 flex flex-col min-h-screen">
+
+  <!-- 1. TECHNICAL TOP BAR -->
+  <aside aria-label="Información técnica del estudio" class="px-6 sm:px-12 py-3 border-b border-zinc-200 bg-zinc-50/90 flex flex-wrap items-center justify-between text-xs font-mono-tech text-zinc-500 uppercase tracking-widest gap-4">
+    <div class="flex items-center gap-4">
+      <span class="flex items-center gap-2 text-zinc-900 font-semibold">
+        <span class="w-2 h-2 rounded-full bg-black animate-ping"></span>
+        SUBSUELO® ARCHIVE
+      </span>
+      <span class="hidden sm:inline text-zinc-300">/</span>
+      <span class="hidden sm:inline text-black font-semibold">DIR. MANU — DISEÑO MULTIMEDIA</span>
+    </div>
+    <div class="flex items-center gap-4">
+      <span>[ 31°25'S, 64°11'W — CBA ]</span>
+      <span class="text-zinc-300">/</span>
+      <span class="text-zinc-900 font-medium">DISPONIBLE 2026</span>
+    </div>
+  </aside>
+
+  <!-- 2. BRAND & NAVIGATION BAR -->
+  <header class="px-6 sm:px-12 py-5 sm:py-6 border-b border-zinc-200 bg-white sticky top-0 z-50 backdrop-blur-md bg-white/95">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="#hero" class="flex items-center group" aria-label="SUBSUELO — Estudio de Diseño">
+        <img src="images/logo-subsuelo.png" 
+             alt="SUBSUELO — Estudio de Diseño" 
+             class="h-10 sm:h-[50px] w-auto object-contain transition-transform duration-300 group-hover:opacity-85">
+      </a>
+
+      <!-- Jump Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-bold uppercase tracking-wider text-zinc-500">
+        <a href="#destacado" class="hover:text-black transition-colors">01. Destacados</a>
+        <a href="#proyectos" class="hover:text-black transition-colors">02. Proyectos</a>
+        <a href="#disciplinas" class="hover:text-black transition-colors">03. Disciplinas</a>
+        <a href="#trayectoria" class="hover:text-black transition-colors">04. Trayectoria</a>
+      </nav>
+
+      <a href="https://wa.me/5493518077074" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-black text-white font-bold text-xs uppercase tracking-widest hover:bg-zinc-800 transition-colors shadow-sm">
+        Iniciar Proyecto ↗
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. HERO: EDITORIAL ASYMMETRIC HEADER -->
+    <section id="hero" class="p-6 sm:p-12 lg:py-20 border-b border-zinc-200 bg-white">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Big Typographic Statement -->
+        <div class="lg:col-span-8 space-y-8">
+          <div class="flex items-center gap-3">
+            <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ 00 // FOCO PRINCIPAL ]</span>
+            <span class="h-px flex-1 bg-zinc-200"></span>
+          </div>
+
+          <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black text-black leading-[0.96] tracking-tight uppercase">
+            Diseño Multimedia <br>
+            <span class="font-light italic text-zinc-500">articulando</span> <br>
+            concepto, imagen & ritmo.
+          </h1>
+
+          <p class="text-lg sm:text-xl text-zinc-600 font-normal max-w-2xl leading-relaxed">
+            Hola, soy <strong class="text-black font-semibold">Manu</strong>. Diseñador multimedia radicado en Córdoba. Concibo el diseño multimedia como un ecosistema integral que engloba <strong>motion graphics</strong>, <strong>identidades dinámicas</strong>, <strong>edición audiovisual</strong>, <strong>proyectos editoriales</strong> y <strong>diseño web</strong>, con un sustento conceptual alimentado por las artes aplicadas y la filosofía.
+          </p>
+
+          <!-- Micro specs strip -->
+          <div class="pt-6 flex flex-wrap gap-x-12 gap-y-4 font-mono-tech text-xs text-zinc-500 border-t border-zinc-100">
+            <div>
+              <span class="text-zinc-400 block text-[10px] uppercase">Disciplina</span>
+              <strong class="text-black font-semibold text-sm">Diseño Multimedia</strong>
+            </div>
+            <div>
+              <span class="text-zinc-400 block text-[10px] uppercase">Especialidades</span>
+              <strong class="text-black font-semibold text-sm">Motion • Brand • Editorial • Web</strong>
+            </div>
+            <div>
+              <span class="text-zinc-400 block text-[10px] uppercase">Base de Estudio</span>
+              <strong class="text-black font-semibold text-sm">Córdoba, Argentina</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Asymmetric Sidebar Card: Director Profile -->
+        <div class="lg:col-span-4 p-6 rounded-2xl bg-zinc-50 border border-zinc-200 space-y-6">
+          <div class="flex items-center justify-between pb-3 border-b border-zinc-200 font-mono-tech text-[11px] text-zinc-500 uppercase">
+            <span>PERFIL PROFESIONAL</span>
+            <span class="text-black font-bold">MANU</span>
+          </div>
+
+          <!-- Static Photo with Architectural Framing -->
+          <div class="relative rounded-xl overflow-hidden bg-zinc-200 aspect-square flex items-center justify-center border border-zinc-300">
+            <img src="images/perfil-manu.jpg" 
+                 alt="Manu — Diseñador Multimedia" 
+                 class="w-full h-full object-cover object-center"
+                 onerror="this.style.display='none'; document.getElementById('avatar-text-fallback').style.display='flex';">
+            
+            <div id="avatar-text-fallback" class="hidden w-full h-full flex flex-col items-center justify-center p-6 bg-zinc-100 text-center">
+              <span class="w-14 h-14 rounded-full bg-black text-white flex items-center justify-center font-bold text-xl mb-3">M</span>
+              <p class="font-bold text-black text-base">Manu</p>
+              <p class="text-xs text-zinc-500">Diseñador Multimedia</p>
+            </div>
+
+            <div class="absolute bottom-3 left-3 px-2.5 py-1 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+              ESTUDIO // CBA
+            </div>
+          </div>
+
+          <div class="space-y-2.5 text-xs text-zinc-600">
+            <div class="flex justify-between py-1.5 border-b border-zinc-200/60">
+              <span class="text-zinc-400 font-mono-tech">Email</span>
+              <a href="mailto:holasubsuelo@gmail.com" class="font-bold text-black hover:underline">holasubsuelo@gmail.com</a>
+            </div>
+            <div class="flex justify-between py-1.5 border-b border-zinc-200/60">
+              <span class="text-zinc-400 font-mono-tech">WhatsApp</span>
+              <a href="https://wa.me/5493518077074" target="_blank" rel="noopener noreferrer" class="font-bold text-black hover:underline">+54 351 8077074</a>
+            </div>
+            <div class="flex justify-between py-1.5">
+              <span class="text-zinc-400 font-mono-tech">Formación</span>
+              <span class="font-semibold text-zinc-800">Spilimbergo / UNC / TEA</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. CARRUSEL DE PROYECTOS DESTACADOS (Imágenes Estáticas) -->
+    <section id="destacado" class="p-6 sm:p-12 lg:py-16 border-b border-zinc-200 bg-zinc-50/50">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-3">
+            <span class="w-3 h-3 bg-black"></span>
+            <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-600 font-bold">
+              PROYECTOS DESTACADOS DEL ARCHIVO
+            </span>
+          </div>
+          
+          <!-- Carousel Controls -->
+          <div class="flex items-center gap-3">
+            <span id="carousel-counter" class="text-xs font-mono-tech font-bold text-black bg-white px-3 py-1.5 rounded border border-zinc-200">
+              01 / 03
+            </span>
+            <div class="flex items-center gap-1.5">
+              <button onclick="prevFeatured()" class="w-9 h-9 rounded-lg bg-white border border-zinc-300 hover:border-black text-black font-bold flex items-center justify-center transition-colors shadow-xs" title="Anterior">
+                ‹
+              </button>
+              <button onclick="nextFeatured()" class="w-9 h-9 rounded-lg bg-white border border-zinc-300 hover:border-black text-black font-bold flex items-center justify-center transition-colors shadow-xs" title="Siguiente">
+                ›
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CAROUSEL WRAPPER -->
+        <div class="relative overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-sm">
+
+          <!-- SLIDE 1: ISEP (Imagen Estática) -->
+          <div class="featured-slide grid lg:grid-cols-12 transition-all duration-500">
+            <div class="lg:col-span-7 bg-zinc-100 relative aspect-[16/10] overflow-hidden flex items-center justify-center group border-r border-zinc-100">
+              <img src="images/port-item1.jpg" 
+                   alt="ISEP Multimedia" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                   onerror="this.src='images/isep10/isep10-portfolio-image-1.jpg';">
+              
+              <span class="absolute top-4 left-4 px-3 py-1.5 rounded bg-black text-white font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                [ FOTOGRAFÍA ESTÁTICA // CASO 01 ]
+              </span>
+            </div>
+
+            <div class="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-between space-y-8">
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-400 uppercase pb-3 border-b border-zinc-100">
+                  <span>CLIENTE: ISEP</span>
+                  <span>2021—PRESENTE</span>
+                </div>
+                <h3 class="text-3xl font-black text-black tracking-tight mt-4 uppercase">
+                  ISEP — Diseño Multimedia & Contenidos
+                </h3>
+                <p class="text-sm text-zinc-600 mt-3 leading-relaxed font-normal">
+                  Desarrollo integral de web brochures y piezas de comunicación visual para la venta y difusión de proyectos pedagógicos y audiovisuales.
+                </p>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex flex-wrap gap-2 text-[10px] font-mono-tech uppercase">
+                  <span class="px-2.5 py-1 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 font-semibold">Diseño Multimedia</span>
+                  <span class="px-2.5 py-1 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 font-semibold">Motion Graphics</span>
+                  <span class="px-2.5 py-1 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 font-semibold">Web Brochure</span>
+                </div>
+                <div class="pt-4 border-t border-zinc-100 flex items-center justify-between text-xs font-bold uppercase tracking-wider">
+                  <a href="isep10-single-portfolio.html" class="text-black hover:underline flex items-center gap-1.5">
+                    Ver Ficha del Caso &rarr;
+                  </a>
+                  <span class="text-zinc-400 font-mono-tech font-normal">[ DESTACADO 01 ]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 2: Jacobin Latinoamérica (Imagen Estática) -->
+          <div class="featured-slide hidden grid lg:grid-cols-12 transition-all duration-500">
+            <div class="lg:col-span-7 bg-zinc-100 relative aspect-[16/10] overflow-hidden flex items-center justify-center group border-r border-zinc-100">
+              <img src="images/port-item5.jpg" 
+                   alt="Jacobin" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                   onerror="this.src='images/ilustracion/ilustracion-portfolio-image-1.jpg';">
+              
+              <span class="absolute top-4 left-4 px-3 py-1.5 rounded bg-black text-white font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                [ FOTOGRAFÍA ESTÁTICA // CASO 02 ]
+              </span>
+            </div>
+
+            <div class="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-between space-y-8">
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-400 uppercase pb-3 border-b border-zinc-100">
+                  <span>CLIENTE: Jacobin Latam</span>
+                  <span>AÑO: 2020</span>
+                </div>
+                <h3 class="text-3xl font-black text-black tracking-tight mt-4 uppercase">
+                  Jacobin — Ilustración & Prensa Impresa
+                </h3>
+                <p class="text-sm text-zinc-600 mt-3 leading-relaxed font-normal">
+                  Serie de ilustraciones conceptuales de prensa para el número inaugural de la revista Jacobin Latinoamérica, combinando poética gráfica y crítica política.
+                </p>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex flex-wrap gap-2 text-[10px] font-mono-tech uppercase">
+                  <span class="px-2.5 py-1 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 font-semibold">Ilustración Editorial</span>
+                  <span class="px-2.5 py-1 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 font-semibold">Prensa Cultural</span>
+                  <span class="px-2.5 py-1 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 font-semibold">Papel / Print</span>
+                </div>
+                <div class="pt-4 border-t border-zinc-100 flex items-center justify-between text-xs font-bold uppercase tracking-wider">
+                  <a href="Ilustracion-single-portfolio.html" class="text-black hover:underline flex items-center gap-1.5">
+                    Ver Ficha del Caso &rarr;
+                  </a>
+                  <span class="text-zinc-400 font-mono-tech font-normal">[ DESTACADO 02 ]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 3: Docta TV (Imagen Estática) -->
+          <div class="featured-slide hidden grid lg:grid-cols-12 transition-all duration-500">
+            <div class="lg:col-span-7 bg-zinc-100 relative aspect-[16/10] overflow-hidden flex items-center justify-center group border-r border-zinc-100">
+              <img src="images/port-item2.jpg" 
+                   alt="Docta TV" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                   onerror="this.src='images/docta/docta-portfolio-image-1.jpg';">
+              
+              <span class="absolute top-4 left-4 px-3 py-1.5 rounded bg-black text-white font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                [ FOTOGRAFÍA ESTÁTICA // CASO 03 ]
+              </span>
+            </div>
+
+            <div class="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-between space-y-8">
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-400 uppercase pb-3 border-b border-zinc-100">
+                  <span>CLIENTE: Docta TV</span>
+                  <span>AÑO: 2019</span>
+                </div>
+                <h3 class="text-3xl font-black text-black tracking-tight mt-4 uppercase">
+                  Docta TV — Sistema Gráfico & Emisión
+                </h3>
+                <p class="text-sm text-zinc-600 mt-3 leading-relaxed font-normal">
+                  Desarrollo de identidad visual integral, zócalos, placas de redes sociales y directrices de estilo para canal televisivo y streaming.
+                </p>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex flex-wrap gap-2 text-[10px] font-mono-tech uppercase">
+                  <span class="px-2.5 py-1 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 font-semibold">Identidad Visual</span>
+                  <span class="px-2.5 py-1 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 font-semibold">Social Media Kit</span>
+                  <span class="px-2.5 py-1 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 font-semibold">Broadcast</span>
+                </div>
+                <div class="pt-4 border-t border-zinc-100 flex items-center justify-between text-xs font-bold uppercase tracking-wider">
+                  <a href="docta-single-portfolio.html" class="text-black hover:underline flex items-center gap-1.5">
+                    Ver Ficha del Caso &rarr;
+                  </a>
+                  <span class="text-zinc-400 font-mono-tech font-normal">[ DESTACADO 03 ]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROYECTOS SELECCIONADOS + BOTÓN CARGAR MÁS -->
+    <section id="proyectos" class="p-6 sm:p-12 lg:py-20 border-b border-zinc-200 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-6">
+          <div>
+            <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ 01 // ARCHIVO DE CASOS ]</span>
+            <h2 class="text-3xl sm:text-5xl font-black text-black tracking-tight mt-1 uppercase">Proyectos Seleccionados</h2>
+          </div>
+
+          <!-- View Switcher -->
+          <div class="flex items-center gap-2 p-1.5 rounded-lg bg-zinc-100 border border-zinc-200 text-xs font-mono-tech font-semibold uppercase">
+            <button onclick="setView('grid')" id="view-grid-btn" class="view-btn active px-3.5 py-1.5 rounded text-zinc-600 transition-all">
+              [ Grid Asimétrico ]
+            </button>
+            <button onclick="setView('list')" id="view-list-btn" class="view-btn px-3.5 py-1.5 rounded text-zinc-600 transition-all">
+              [ Índice Editorial ]
+            </button>
+          </div>
+        </div>
+
+        <!-- VIEW A: ASYMMETRIC GRID VIEW -->
+        <div id="grid-view-container" class="grid sm:grid-cols-2 lg:grid-cols-12 gap-8">
+
+          <!-- Proyecto 1: Jacobin (Big 7-col) -->
+          <article class="lg:col-span-7 rounded-2xl border border-zinc-200 bg-white overflow-hidden hover-lift group flex flex-col justify-between">
+            <div class="aspect-[16/10] bg-zinc-100 overflow-hidden relative">
+              <img src="images/port-item5.jpg" 
+                   alt="Jacobin" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                   onerror="this.src='images/ilustracion/ilustracion-portfolio-image-1.jpg';">
+              <span class="absolute top-4 left-4 px-2.5 py-1 rounded bg-black text-white font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                Ilustración Editorial
+              </span>
+            </div>
+            <div class="p-8 space-y-4">
+              <div class="flex justify-between text-xs font-mono-tech text-zinc-400 uppercase">
+                <span>Cliente: Jacobin Latam</span>
+                <span>Revista N°1</span>
+              </div>
+              <h4 class="text-2xl font-bold text-black uppercase tracking-tight">Jacobin — Ilustración Conceptual</h4>
+              <p class="text-sm text-zinc-600 leading-relaxed font-normal">
+                Desarrollo de piezas de ilustración editorial de prensa crítica para el primer número impreso de Jacobin Latinoamérica.
+              </p>
+              <div class="pt-4 border-t border-zinc-100 flex justify-between items-center text-xs font-bold uppercase">
+                <span class="text-zinc-500 font-mono-tech font-normal">Prensa Internacional</span>
+                <a href="Ilustracion-single-portfolio.html" class="text-black hover:underline">Explorar Caso &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: Docta TV (5-col) -->
+          <article class="lg:col-span-5 rounded-2xl border border-zinc-200 bg-white overflow-hidden hover-lift group flex flex-col justify-between">
+            <div class="aspect-[16/10] bg-zinc-100 overflow-hidden relative">
+              <img src="images/port-item2.jpg" 
+                   alt="Docta TV" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                   onerror="this.src='images/docta/docta-portfolio-image-1.jpg';">
+              <span class="absolute top-4 left-4 px-2.5 py-1 rounded bg-zinc-900 text-white font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                Identidad & Social
+              </span>
+            </div>
+            <div class="p-8 space-y-4">
+              <div class="flex justify-between text-xs font-mono-tech text-zinc-400 uppercase">
+                <span>Cliente: Docta TV</span>
+                <span>Canal / Streaming</span>
+              </div>
+              <h4 class="text-2xl font-bold text-black uppercase tracking-tight">Docta TV — Sistema Gráfico & Placas</h4>
+              <p class="text-sm text-zinc-600 leading-relaxed font-normal">
+                Identidad visual integral, paquete de placas animadas para redes sociales y guías de emisión televisiva.
+              </p>
+              <div class="pt-4 border-t border-zinc-100 flex justify-between items-center text-xs font-bold uppercase">
+                <span class="text-zinc-500 font-mono-tech font-normal">Brand Kit</span>
+                <a href="docta-single-portfolio.html" class="text-black hover:underline">Explorar Caso &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: Lunt Inc. (6-col) -->
+          <article class="lg:col-span-6 rounded-2xl border border-zinc-200 bg-white overflow-hidden hover-lift group flex flex-col justify-between">
+            <div class="aspect-[16/10] bg-zinc-100 overflow-hidden relative">
+              <img src="images/port-item3.jpg" 
+                   alt="Lunt" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                   onerror="this.src='images/lunt/lunt-portfolio-image-1.jpg';">
+              <span class="absolute top-4 left-4 px-2.5 py-1 rounded bg-zinc-200 text-zinc-900 font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                Web Brochure
+              </span>
+            </div>
+            <div class="p-8 space-y-4">
+              <div class="flex justify-between text-xs font-mono-tech text-zinc-400 uppercase">
+                <span>Cliente: Lunt Inc.</span>
+                <span>Audiovisual Sales</span>
+              </div>
+              <h4 class="text-2xl font-bold text-black uppercase tracking-tight">Lunt — Web Brochure Audiovisual</h4>
+              <p class="text-sm text-zinc-600 leading-relaxed font-normal">
+                Maquetación interactiva y diseño para venta y presentación de proyectos cinematográficos internacionales.
+              </p>
+              <div class="pt-4 border-t border-zinc-100 flex justify-between items-center text-xs font-bold uppercase">
+                <span class="text-zinc-500 font-mono-tech font-normal">Dossier Digital</span>
+                <a href="lunt-single-portfolio.html" class="text-black hover:underline">Explorar Caso &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 4: Mygoals (6-col) -->
+          <article class="lg:col-span-6 rounded-2xl border border-zinc-200 bg-white overflow-hidden hover-lift group flex flex-col justify-between">
+            <div class="aspect-[16/10] bg-zinc-100 overflow-hidden relative">
+              <img src="images/port-item4.jpg" 
+                   alt="Mygoals" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                   onerror="this.src='images/mygoals/mygoals-01-home.jpg';">
+              <span class="absolute top-4 left-4 px-2.5 py-1 rounded bg-zinc-200 text-zinc-900 font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                Digital / UI
+              </span>
+            </div>
+            <div class="p-8 space-y-4">
+              <div class="flex justify-between text-xs font-mono-tech text-zinc-400 uppercase">
+                <span>Cliente: MyGoals</span>
+                <span>Educación Online</span>
+              </div>
+              <h4 class="text-2xl font-bold text-black uppercase tracking-tight">MyGoals — Plataforma Web Institucional</h4>
+              <p class="text-sm text-zinc-600 leading-relaxed font-normal">
+                Diseño de interfaz para academia de inglés 100% online, optimizada para conversión y navegación clara hacia cursos, experiencias y campus HUB.
+              </p>
+              <div class="pt-4 border-t border-zinc-100 flex justify-between items-center text-xs font-bold uppercase">
+                <span class="text-zinc-500 font-mono-tech font-normal">Web & UX</span>
+                <a href="Mygoals-single-portfolio.html" class="text-black hover:underline">Explorar Caso &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROYECTOS EXTRA (Cargados al hacer click en el botón) -->
+
+          <!-- Proyecto Extra 5: Samadhi Productora (7-col) -->
+          <article class="extra-project hidden lg:col-span-7 rounded-2xl border border-zinc-200 bg-white overflow-hidden hover-lift group flex flex-col justify-between fade-in">
+            <div class="aspect-[16/10] bg-zinc-100 overflow-hidden relative">
+              <img src="images/samadhi/samadhi-01-hero-reel.jpg" 
+                   alt="Samadhi Productora" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-4 left-4 px-2.5 py-1 rounded bg-black text-white font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                Web & Audiovisual
+              </span>
+            </div>
+            <div class="p-8 space-y-4">
+              <div class="flex justify-between text-xs font-mono-tech text-zinc-400 uppercase">
+                <span>Cliente: Samadhi Productora</span>
+                <span>Córdoba / Sierras Chicas</span>
+              </div>
+              <h4 class="text-2xl font-bold text-black uppercase tracking-tight">Samadhi Productora — Sitio Web & Sistema Visual</h4>
+              <p class="text-sm text-zinc-600 leading-relaxed font-normal">
+                Diseño web integral, sistema iconográfico y showreel para productora audiovisual especializada en streaming, corporativo y rental.
+              </p>
+              <div class="pt-4 border-t border-zinc-100 flex justify-between items-center text-xs font-bold uppercase">
+                <span class="text-zinc-500 font-mono-tech font-normal">Web & UI</span>
+                <a href="samadhi-single-portfolio.html" class="text-black hover:underline">Explorar Caso &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto Extra 6: Isologotipos a pedido (5-col) -->
+          <article class="extra-project hidden lg:col-span-5 rounded-2xl border border-zinc-200 bg-white overflow-hidden hover-lift group flex flex-col justify-between fade-in">
+            <div class="aspect-[16/10] bg-[#f7f7f7] overflow-hidden relative flex items-center justify-center">
+              <img src="images/isologotipos/leitmotiv-01-color.png" 
+                   alt="Isologotipos a pedido — Leit Motiv Films" 
+                   class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-4 left-4 px-2.5 py-1 rounded bg-black text-white font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                Logofolio / Marcas
+              </span>
+            </div>
+            <div class="p-8 space-y-4">
+              <div class="flex justify-between text-xs font-mono-tech text-zinc-400 uppercase">
+                <span>Colección de Identidades</span>
+                <span>05 Marcas</span>
+              </div>
+              <h4 class="text-2xl font-bold text-black uppercase tracking-tight">Isologotipos a pedido</h4>
+              <p class="text-sm text-zinc-600 leading-relaxed font-normal">
+                Archivo de marcas y monogramas por encargo: Leit Motiv Films, Kioto Sushi Express, NOFX, Módulo y Señal Mutante.
+              </p>
+              <div class="pt-4 border-t border-zinc-100 flex justify-between items-center text-xs font-bold uppercase">
+                <span class="text-zinc-500 font-mono-tech font-normal">Identidad & Signo</span>
+                <a href="isologotipos-single-portfolio.html" class="text-black hover:underline">Explorar Colección &rarr;</a>
+              </div>
+            </div>
+          </article>
+          
+          <!-- Proyecto Extra 7: Usina de Arte (6-col) -->
+          <article class="extra-project hidden lg:col-span-6 rounded-2xl border border-zinc-200 bg-white overflow-hidden hover-lift group flex flex-col justify-between fade-in">
+            <div class="aspect-[16/10] bg-white overflow-hidden relative flex items-center justify-center p-3">
+              <img src="images/usina/usina-01-afiches.jpg" 
+                   alt="Usina de Arte — Afiches y Catálogos" 
+                   class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-4 left-4 px-2.5 py-1 rounded bg-black text-white font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                Editorial & Cultura
+              </span>
+            </div>
+            <div class="p-8 space-y-4">
+              <div class="flex justify-between text-xs font-mono-tech text-zinc-400 uppercase">
+                <span>Cliente: Usina de Arte</span>
+                <span>Córdoba, AR</span>
+              </div>
+              <h4 class="text-2xl font-bold text-black uppercase tracking-tight">Usina de Arte — Identidad & Gráfica de Muestras</h4>
+              <p class="text-sm text-zinc-600 leading-relaxed font-normal">
+                Identidad, afiches y catálogos desplegables para productora de artistas contemporáneos (El Gran Vidrio).
+              </p>
+              <div class="pt-4 border-t border-zinc-100 flex justify-between items-center text-xs font-bold uppercase">
+                <span class="text-zinc-500 font-mono-tech font-normal">Gestión Cultural</span>
+                <a href="usina-single-portfolio.html" class="text-black hover:underline">Explorar Caso &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto Extra 8: UCCSNAL (6-col) -->
+          <article class="extra-project hidden lg:col-span-6 rounded-2xl border border-zinc-200 bg-white overflow-hidden hover-lift group flex flex-col justify-between fade-in">
+            <div class="aspect-[16/10] bg-zinc-100 overflow-hidden relative">
+              <img src="images/uccsnal/uccsnal-01-home.jpg" 
+                   alt="UCCSNAL — Al servicio de la ciencia digna" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-4 left-4 px-2.5 py-1 rounded bg-black text-white font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                Web & Ciencia Digna
+              </span>
+            </div>
+            <div class="p-8 space-y-4">
+              <div class="flex justify-between text-xs font-mono-tech text-zinc-400 uppercase">
+                <span>Organización: UCCSNAL</span>
+                <span>América Latina</span>
+              </div>
+              <h4 class="text-2xl font-bold text-black uppercase tracking-tight">UCCSNAL — Plataforma Web & Ciencia Digna</h4>
+              <p class="text-sm text-zinc-600 leading-relaxed font-normal">
+                Diseño web y portal editorial para la red científica latinoamericana y su publicación periódica Revista Ciencia Digna.
+              </p>
+              <div class="pt-4 border-t border-zinc-100 flex justify-between items-center text-xs font-bold uppercase">
+                <span class="text-zinc-500 font-mono-tech font-normal">Editorial Digital</span>
+                <a href="uccsnal-single-portfolio.html" class="text-black hover:underline">Explorar Caso &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto Extra 6: Red Experimenta (7-col) -->
+          <article class="extra-project hidden lg:col-span-7 rounded-2xl border border-zinc-200 bg-white overflow-hidden hover-lift group flex flex-col justify-between fade-in">
+            <div class="aspect-[16/10] bg-zinc-100 overflow-hidden relative">
+              <img src="images/portfolio-thumbnail-6.jpg" 
+                   alt="Red Experimenta" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-4 left-4 px-2.5 py-1 rounded bg-black text-white font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                Identidad Cooperativa
+              </span>
+            </div>
+            <div class="p-8 space-y-4">
+              <div class="flex justify-between text-xs font-mono-tech text-zinc-400 uppercase">
+                <span>Cliente: Mutual Conexión</span>
+                <span>2015—2017</span>
+              </div>
+              <h4 class="text-2xl font-bold text-black uppercase tracking-tight">Red Experimenta — Identidad & Formación</h4>
+              <p class="text-sm text-zinc-600 leading-relaxed font-normal">
+                Dirección de arte, identidad visual y materiales formativos para proyectos comunitarios y cooperativos.
+              </p>
+              <div class="pt-4 border-t border-zinc-100 flex justify-between items-center text-xs font-bold uppercase">
+                <span class="text-zinc-500 font-mono-tech font-normal">Gestión & Diseño</span>
+                <span class="text-black font-semibold">Caso Archivado</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto Extra 6: T.E.A. Audiovisual (5-col) -->
+          <article class="extra-project hidden lg:col-span-5 rounded-2xl border border-zinc-200 bg-white overflow-hidden hover-lift group flex flex-col justify-between fade-in">
+            <div class="aspect-[16/10] bg-zinc-100 overflow-hidden relative">
+              <img src="images/portfolio-thumbnail-7.jpg" 
+                   alt="TEA" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-4 left-4 px-2.5 py-1 rounded bg-zinc-900 text-white font-mono-tech text-[10px] uppercase font-bold tracking-wider">
+                Experimental
+              </span>
+            </div>
+            <div class="p-8 space-y-4">
+              <div class="flex justify-between text-xs font-mono-tech text-zinc-400 uppercase">
+                <span>T.E.A. // CCR</span>
+                <span>2017—2020</span>
+              </div>
+              <h4 class="text-2xl font-bold text-black uppercase tracking-tight">T.E.A. — Experimentación Audiovisual</h4>
+              <p class="text-sm text-zinc-600 leading-relaxed font-normal">
+                Investigación en formatos cinematográficos analógicos/digitales, sonido y poéticas del montaje.
+              </p>
+              <div class="pt-4 border-t border-zinc-100 flex justify-between items-center text-xs font-bold uppercase">
+                <span class="text-zinc-500 font-mono-tech font-normal">Cine & Montaje</span>
+                <span class="text-black font-semibold">Investigación</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- VIEW B: EDITORIAL INDEX LIST VIEW -->
+        <div id="list-view-container" class="hidden divide-y divide-zinc-200 border-y border-zinc-200 mt-6">
+          <!-- Row 1 -->
+          <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-zinc-50 transition-colors px-4 group">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono-tech text-xs text-zinc-400 font-bold">01</span>
+              <div>
+                <h4 class="font-bold text-black text-lg uppercase group-hover:underline">ISEP — Diseño Multimedia & Contenidos</h4>
+                <p class="text-xs text-zinc-500">Video brochure, animación y comunicación pedagógica</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-8 text-xs font-mono-tech">
+              <span class="text-zinc-400 uppercase">MULTIMEDIA</span>
+              <span class="text-zinc-400">2021—PRES</span>
+              <a href="isep10-single-portfolio.html" class="font-bold text-black hover:underline">[ DETALLES ↗ ]</a>
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-zinc-50 transition-colors px-4 group">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono-tech text-xs text-zinc-400 font-bold">02</span>
+              <div>
+                <h4 class="font-bold text-black text-lg uppercase group-hover:underline">Jacobin Latinoamérica — Revista N°1</h4>
+                <p class="text-xs text-zinc-500">Ilustración conceptual para prensa internacional impresa</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-8 text-xs font-mono-tech">
+              <span class="text-zinc-400 uppercase">EDITORIAL</span>
+              <span class="text-zinc-400">2020</span>
+              <a href="Ilustracion-single-portfolio.html" class="font-bold text-black hover:underline">[ DETALLES ↗ ]</a>
+            </div>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-zinc-50 transition-colors px-4 group">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono-tech text-xs text-zinc-400 font-bold">03</span>
+              <div>
+                <h4 class="font-bold text-black text-lg uppercase group-hover:underline">Docta TV — Sistema Gráfico & Placas</h4>
+                <p class="text-xs text-zinc-500">Identidad televisiva y kit de placas para emisión y redes</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-8 text-xs font-mono-tech">
+              <span class="text-zinc-400 uppercase">BRANDING</span>
+              <span class="text-zinc-400">2019</span>
+              <a href="docta-single-portfolio.html" class="font-bold text-black hover:underline">[ DETALLES ↗ ]</a>
+            </div>
+          </div>
+
+          <!-- Row 4 -->
+          <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-zinc-50 transition-colors px-4 group">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono-tech text-xs text-zinc-400 font-bold">04</span>
+              <div>
+                <h4 class="font-bold text-black text-lg uppercase group-hover:underline">Lunt Inc. — Web Brochure</h4>
+                <p class="text-xs text-zinc-500">Dossier digital interactivo para venta de producciones audiovisuales</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-8 text-xs font-mono-tech">
+              <span class="text-zinc-400 uppercase">DIGITAL</span>
+              <span class="text-zinc-400">2021</span>
+              <a href="lunt-single-portfolio.html" class="font-bold text-black hover:underline">[ DETALLES ↗ ]</a>
+            </div>
+          </div>
+
+          <!-- Row Extra 5: MyGoals -->
+          <div class="extra-project hidden py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-zinc-50 transition-colors px-4 group fade-in">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono-tech text-xs text-zinc-400 font-bold">05</span>
+              <div>
+                <h4 class="font-bold text-black text-lg uppercase group-hover:underline">MyGoals — Plataforma Web Institucional</h4>
+                <p class="text-xs text-zinc-500">Academia de inglés 100% online, experiencias comunitarias y campus HUB</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-8 text-xs font-mono-tech">
+              <span class="text-zinc-400 uppercase">WEB / UI</span>
+              <span class="text-zinc-400">ONLINE</span>
+              <a href="Mygoals-single-portfolio.html" class="font-bold text-black hover:underline">[ DETALLES ↗ ]</a>
+            </div>
+          </div>
+
+          <!-- Row Extra 6: Samadhi Productora -->
+          <div class="extra-project hidden py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-zinc-50 transition-colors px-4 group fade-in">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono-tech text-xs text-zinc-400 font-bold">06</span>
+              <div>
+                <h4 class="font-bold text-black text-lg uppercase group-hover:underline">Samadhi Productora — Sitio Web & Sistema Visual</h4>
+                <p class="text-xs text-zinc-500">Productora audiovisual, streaming multicámara, iconografía y rental</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-8 text-xs font-mono-tech">
+              <span class="text-zinc-400 uppercase">WEB / AUDIOVISUAL</span>
+              <span class="text-zinc-400">ONLINE</span>
+              <a href="samadhi-single-portfolio.html" class="font-bold text-black hover:underline">[ DETALLES ↗ ]</a>
+            </div>
+          </div>
+
+          <!-- Row Extra 7: Isologotipos a pedido -->
+          <div class="extra-project hidden py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-zinc-50 transition-colors px-4 group fade-in">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono-tech text-xs text-zinc-400 font-bold">07</span>
+              <div>
+                <h4 class="font-bold text-black text-lg uppercase group-hover:underline">Isologotipos a pedido — Archivo de Marcas</h4>
+                <p class="text-xs text-zinc-500">Colección de marcas por encargo (Leit Motiv, Kioto Sushi, NOFX, Módulo, Señal Mutante)</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-8 text-xs font-mono-tech">
+              <span class="text-zinc-400 uppercase">LOGOFOLIO</span>
+              <span class="text-zinc-400">ACTIVO</span>
+              <a href="isologotipos-single-portfolio.html" class="font-bold text-black hover:underline">[ DETALLES ↗ ]</a>
+            </div>
+          </div>
+
+          <!-- Row Extra 8: Usina de Arte -->
+          <div class="extra-project hidden py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-zinc-50 transition-colors px-4 group fade-in">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono-tech text-xs text-zinc-400 font-bold">08</span>
+              <div>
+                <h4 class="font-bold text-black text-lg uppercase group-hover:underline">Usina de Arte — Identidad & Gráfica de Muestras</h4>
+                <p class="text-xs text-zinc-500">Productora de artistas en Córdoba: afiches y catálogos comerciales (El Gran Vidrio)</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-8 text-xs font-mono-tech">
+              <span class="text-zinc-400 uppercase">CULTURA</span>
+              <span class="text-zinc-400">EDITORIAL</span>
+              <a href="usina-single-portfolio.html" class="font-bold text-black hover:underline">[ DETALLES ↗ ]</a>
+            </div>
+          </div>
+
+          <!-- Row Extra 9: UCCSNAL -->
+          <div class="extra-project hidden py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-zinc-50 transition-colors px-4 group fade-in">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono-tech text-xs text-zinc-400 font-bold">09</span>
+              <div>
+                <h4 class="font-bold text-black text-lg uppercase group-hover:underline">UCCSNAL — Plataforma Web & Revista Ciencia Digna</h4>
+                <p class="text-xs text-zinc-500">Portal regional y publicación científica latinoamericana (uccsnal.org)</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-8 text-xs font-mono-tech">
+              <span class="text-zinc-400 uppercase">WEB / EDITORIAL</span>
+              <span class="text-zinc-400">LATAM</span>
+              <a href="uccsnal-single-portfolio.html" class="font-bold text-black hover:underline">[ DETALLES ↗ ]</a>
+            </div>
+          </div>
+
+          <!-- Row Extra 10 -->
+          <div class="extra-project hidden py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-zinc-50 transition-colors px-4 group fade-in">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono-tech text-xs text-zinc-400 font-bold">10</span>
+              <div>
+                <h4 class="font-bold text-black text-lg uppercase group-hover:underline">Red Experimenta — Identidad & Formación</h4>
+                <p class="text-xs text-zinc-500">Comunicación comunitaria y coordinación de diseño</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-8 text-xs font-mono-tech">
+              <span class="text-zinc-400 uppercase">GESTIÓN</span>
+              <span class="text-zinc-400">2015—2017</span>
+              <span class="font-bold text-zinc-400">[ ARCHIVADO ]</span>
+            </div>
+          </div>
+
+          <!-- Row Extra 11 -->
+          <div class="extra-project hidden py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-zinc-50 transition-colors px-4 group fade-in">
+            <div class="flex items-baseline gap-6">
+              <span class="font-mono-tech text-xs text-zinc-400 font-bold">11</span>
+              <div>
+                <h4 class="font-bold text-black text-lg uppercase group-hover:underline">T.E.A. — Experimentación Audiovisual</h4>
+                <p class="text-xs text-zinc-500">Investigación en formatos cinematográficos y montaje</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-8 text-xs font-mono-tech">
+              <span class="text-zinc-400 uppercase">EXPERIMENTAL</span>
+              <span class="text-zinc-400">2017—2020</span>
+              <span class="font-bold text-zinc-400">[ ARCHIVADO ]</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- BOTÓN VISIBLE CARGAR MÁS PROYECTOS -->
+        <div class="pt-12 text-center">
+          <button id="load-more-btn" onclick="toggleLoadMore()" class="px-8 py-3.5 rounded-full bg-zinc-100 hover:bg-black hover:text-white border border-zinc-300 text-black font-bold text-xs font-mono-tech uppercase tracking-widest transition-all shadow-xs cursor-pointer">
+            [ Cargar más proyectos + ]
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ASYMMETRIC BENTO GRID: DISCIPLINAS (Foco Multimedia) -->
+    <section id="disciplinas" class="p-6 sm:p-12 lg:py-20 border-b border-zinc-200 bg-zinc-50/70">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ 02 // CAPACIDADES DE ESTUDIO ]</span>
+          <h2 class="text-3xl sm:text-5xl font-black text-black tracking-tight mt-1 uppercase">Ecosistema Multimedia</h2>
+          <p class="text-sm sm:text-base text-zinc-600 mt-2">
+            El diseño multimedia como disciplina integradora: articulando imagen fija, movimiento, tipografía e interacción digital.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-12 gap-6">
+          <!-- Bento 1: Multimedia Principal (Wide 7 cols) -->
+          <div class="md:col-span-7 p-8 sm:p-10 rounded-2xl bg-white border border-zinc-200 flex flex-col justify-between space-y-8 hover-lift">
+            <div class="flex justify-between items-start">
+              <span class="w-12 h-12 rounded-xl bg-black text-white font-mono-tech font-bold text-base flex items-center justify-center">01</span>
+              <span class="text-[10px] font-mono-tech uppercase tracking-widest px-3 py-1 rounded bg-zinc-100 text-zinc-700 font-bold">Núcleo Central</span>
+            </div>
+            <div>
+              <h3 class="text-2xl sm:text-3xl font-black text-black tracking-tight uppercase">Diseño Multimedia & Motion</h3>
+              <p class="text-sm text-zinc-600 mt-3 leading-relaxed">
+                Animación gráfica 2D/3D englobada en la producción audiovisual, montaje rítmico, postproducción y piezas interactivas dinámicas pensadas para pantallas y formatos híbridos.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 text-[10px] font-mono-tech uppercase pt-4 border-t border-zinc-100">
+              <span class="px-2.5 py-1 rounded bg-zinc-100">After Effects</span>
+              <span class="px-2.5 py-1 rounded bg-zinc-100">Premiere</span>
+              <span class="px-2.5 py-1 rounded bg-zinc-100">C4D</span>
+              <span class="px-2.5 py-1 rounded bg-zinc-100">Composición</span>
+            </div>
+          </div>
+
+          <!-- Bento 2: Branding (5 cols) -->
+          <div class="md:col-span-5 p-8 sm:p-10 rounded-2xl bg-white border border-zinc-200 flex flex-col justify-between space-y-8 hover-lift">
+            <div class="flex justify-between items-start">
+              <span class="w-12 h-12 rounded-xl bg-zinc-200 text-black font-mono-tech font-bold text-base flex items-center justify-center">02</span>
+              <span class="text-[10px] font-mono-tech uppercase tracking-widest px-3 py-1 rounded bg-zinc-100 text-zinc-700 font-bold">Identidad</span>
+            </div>
+            <div>
+              <h3 class="text-2xl font-black text-black tracking-tight uppercase">Sistemas Visuales Dinámicos</h3>
+              <p class="text-sm text-zinc-600 mt-3 leading-relaxed">
+                Marcas pensadas para mutar, animarse y adaptarse con coherencia en televisión, redes y formatos analógicos.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 text-[10px] font-mono-tech uppercase pt-4 border-t border-zinc-100">
+              <span class="px-2.5 py-1 rounded bg-zinc-100">Brand Guidelines</span>
+              <span class="px-2.5 py-1 rounded bg-zinc-100">Broadcast Design</span>
+            </div>
+          </div>
+
+          <!-- Bento 3: Editorial & Concepto (4 cols) -->
+          <div class="md:col-span-4 p-8 rounded-2xl bg-white border border-zinc-200 flex flex-col justify-between space-y-6 hover-lift">
+            <div class="flex justify-between items-start">
+              <span class="w-10 h-10 rounded-lg bg-zinc-100 text-black font-mono-tech font-bold text-sm flex items-center justify-center">03</span>
+              <span class="text-[10px] font-mono-tech uppercase tracking-widest px-2.5 py-1 rounded bg-zinc-100 text-zinc-700 font-bold">Impreso & Prensa</span>
+            </div>
+            <div>
+              <h3 class="text-xl font-black text-black tracking-tight uppercase">Diseño Editorial & Gráfica</h3>
+              <p class="text-xs text-zinc-600 mt-2 leading-relaxed">
+                Composición tipográfica rigurosa, ilustración y diseño para publicaciones independientes, libros y revistas.
+              </p>
+            </div>
+            <div class="text-[10px] font-mono-tech uppercase text-zinc-400">
+              InDesign • Tipografía Editorial
+            </div>
+          </div>
+
+          <!-- Bento 4: Digital, Web & UI (8 cols) -->
+          <div class="md:col-span-8 p-8 rounded-2xl bg-white border border-zinc-200 flex flex-col justify-between space-y-6 hover-lift">
+            <div class="flex justify-between items-start">
+              <span class="w-10 h-10 rounded-lg bg-zinc-100 text-black font-mono-tech font-bold text-sm flex items-center justify-center">04</span>
+              <span class="text-[10px] font-mono-tech uppercase tracking-widest px-2.5 py-1 rounded bg-zinc-100 text-zinc-700 font-bold">Digital / Web</span>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-6">
+              <div>
+                <h3 class="text-xl font-black text-black tracking-tight uppercase">Web Brochures & Interfaces</h3>
+                <p class="text-xs text-zinc-600 mt-2 leading-relaxed">
+                  Diseño centrado en la lectura inmersiva, experiencias interactivas y arquitectura de información para proyectos de alto impacto.
+                </p>
+              </div>
+              <div class="space-y-2 text-xs font-mono-tech text-zinc-500 pt-2 sm:pt-0 sm:border-l sm:border-zinc-100 sm:pl-6">
+                <div class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-black"></span>
+                  <span>Figma • Wireframing • Prototipado</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-black"></span>
+                  <span>HTML5 • CSS Moderno • Responsive</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-black"></span>
+                  <span>Optimización visual de rendimiento</span>
+                </div>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 text-[10px] font-mono-tech uppercase pt-3 border-t border-zinc-100">
+              <span class="px-2.5 py-1 rounded bg-zinc-100">UI / UX</span>
+              <span class="px-2.5 py-1 rounded bg-zinc-100">Dossiers Digitales</span>
+              <span class="px-2.5 py-1 rounded bg-zinc-100">Landing Pages</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TRAYECTORIA ACADÉMICA & ANTECEDENTES -->
+    <section id="trayectoria" class="p-6 sm:p-12 lg:py-20 border-b border-zinc-200 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ 03 // FORMACIÓN & CRONOLOGÍA ]</span>
+          <h2 class="text-3xl sm:text-5xl font-black text-black tracking-tight mt-1 uppercase">Trayectoria Interdisciplinaria</h2>
+          <p class="text-sm sm:text-base text-zinc-600 mt-2">
+            La base de SUBSUELO se apoya en un recorrido pedagógico y productivo que cruza las artes visuales, el cine y el pensamiento crítico.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Item 1 -->
+          <div class="p-6 rounded-2xl border border-zinc-200 bg-zinc-50/50 space-y-4">
+            <span class="text-xs font-mono-tech font-bold text-zinc-400">[ 2011 — 2014 ]</span>
+            <h4 class="font-bold text-black text-base uppercase">Tecnicatura Superior en Artes Aplicadas</h4>
+            <p class="text-xs text-zinc-600 leading-relaxed font-normal">
+              Escuela Superior de Artes Aplicadas Lino Enea Spilimbergo (UPC). Formación proyectual en forma, espacio y comunicación visual.
+            </p>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="p-6 rounded-2xl border border-zinc-200 bg-zinc-50/50 space-y-4">
+            <span class="text-xs font-mono-tech font-bold text-zinc-400">[ 2014 — 2018 ]</span>
+            <h4 class="font-bold text-black text-base uppercase">Licenciatura en Filosofía</h4>
+            <p class="text-xs text-zinc-600 leading-relaxed font-normal">
+              Facultad de Filosofía y Humanidades (UNC). Profundización en estética, teoría crítica, epistemología y lógica argumental.
+            </p>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="p-6 rounded-2xl border border-zinc-200 bg-zinc-50/50 space-y-4">
+            <span class="text-xs font-mono-tech font-bold text-zinc-400">[ 2017 — 2020 ]</span>
+            <h4 class="font-bold text-black text-base uppercase">Taller Experimental Audiovisual</h4>
+            <p class="text-xs text-zinc-600 leading-relaxed font-normal">
+              Centro Cultural Recoleta / T.E.A. Experimentación en montaje, narrativa no lineal y cruces entre video e instalación.
+            </p>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="p-6 rounded-2xl border border-zinc-200 bg-zinc-50/50 space-y-4">
+            <span class="text-xs font-mono-tech font-bold text-zinc-400">[ 2021 — HOY ]</span>
+            <h4 class="font-bold text-black text-base uppercase">Práctica Profesional Independiente</h4>
+            <p class="text-xs text-zinc-600 leading-relaxed font-normal">
+              Dirección creativa de SUBSUELO para clientes de educación, medios, cultura y tecnología en Argentina y el exterior.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER: BIG TYPOGRAPHY & CONTACT CHANNELS -->
+  <footer class="p-6 sm:p-12 lg:py-20 bg-zinc-950 text-white mt-auto">
+    <div class="max-w-7xl mx-auto space-y-12">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-12 border-b border-zinc-800">
+        <div class="space-y-4 max-w-2xl">
+          <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ 04 // CONTACTO DIRECTO ]</span>
+          <h2 class="text-4xl sm:text-6xl font-black tracking-tight uppercase leading-[0.95]">
+            ¿Conversamos sobre un nuevo proyecto?
+          </h2>
+          <p class="text-sm sm:text-base text-zinc-400">
+            Disponible para encargos de diseño multimedia, identidades en movimiento, dossiers interactivos y consultoría de diseño.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+          <a href="mailto:holasubsuelo@gmail.com" class="px-8 py-4 rounded-full bg-white text-black font-bold text-xs uppercase tracking-widest hover:bg-zinc-200 transition-colors text-center shadow-lg">
+            holasubsuelo@gmail.com ↗
+          </a>
+          <a href="https://wa.me/5493518077074" target="_blank" rel="noopener noreferrer" class="px-8 py-4 rounded-full bg-zinc-900 border border-zinc-700 text-white font-bold text-xs uppercase tracking-widest hover:bg-zinc-800 transition-colors text-center">
+            WhatsApp: +54 351 8077074
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between text-xs font-mono-tech text-zinc-500 gap-4">
+        <span>© 2026 SUBSUELO® • MANU • CÓRDOBA, ARGENTINA</span>
+        <div class="flex items-center gap-6">
+          <span>ESQUEMA: 50% ANTICIPO / 50% ENTREGA</span>
+          <span>•</span>
+          <a href="#hero" class="hover:text-white transition-colors">[ SUBIR AL INICIO ↑ ]</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT: CAROUSEL & LOAD MORE FUNCTIONALITY -->
+  <script>
+    // 1. CAROUSEL DE PROYECTOS DESTACADOS
+    let currentFeaturedIndex = 0;
+    const featuredSlides = document.querySelectorAll('.featured-slide');
+    const counterEl = document.getElementById('carousel-counter');
+
+    function showSlide(index) {
+      if (!featuredSlides.length) return;
+      if (index >= featuredSlides.length) index = 0;
+      if (index < 0) index = featuredSlides.length - 1;
+      
+      currentFeaturedIndex = index;
+
+      featuredSlides.forEach((slide, i) => {
+        if (i === currentFeaturedIndex) {
+          slide.classList.remove('hidden');
+          slide.classList.add('fade-in');
+        } else {
+          slide.classList.add('hidden');
+          slide.classList.remove('fade-in');
+        }
+      });
+
+      if (counterEl) {
+        counterEl.textContent = `0${currentFeaturedIndex + 1} / 0${featuredSlides.length}`;
+      }
+    }
+
+    function nextFeatured() {
+      showSlide(currentFeaturedIndex + 1);
+    }
+
+    function prevFeatured() {
+      showSlide(currentFeaturedIndex - 1);
+    }
+
+    // 2. TOGGLE VIEW: GRID VS LIST
+    function setView(viewType) {
+      const gridView = document.getElementById('grid-view-container');
+      const listView = document.getElementById('list-view-container');
+      const gridBtn = document.getElementById('view-grid-btn');
+      const listBtn = document.getElementById('view-list-btn');
+
+      if (!gridView || !listView) return;
+
+      if (viewType === 'grid') {
+        gridView.classList.remove('hidden');
+        listView.classList.add('hidden');
+        gridBtn.classList.add('active');
+        listBtn.classList.remove('active');
+      } else {
+        gridView.classList.add('hidden');
+        listView.classList.remove('hidden');
+        listBtn.classList.add('active');
+        gridBtn.classList.remove('active');
+      }
+    }
+
+    // 3. LOAD MORE PROJECTS
+    let projectsExpanded = false;
+    function toggleLoadMore() {
+      const extraProjects = document.querySelectorAll('.extra-project');
+      const loadBtn = document.getElementById('load-more-btn');
+
+      projectsExpanded = !projectsExpanded;
+
+      extraProjects.forEach(item => {
+        if (projectsExpanded) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+
+      if (loadBtn) {
+        if (projectsExpanded) {
+          loadBtn.textContent = "[ Menos proyectos - ]";
+          loadBtn.classList.add('bg-black', 'text-white');
+          loadBtn.classList.remove('bg-zinc-100', 'text-black');
+        } else {
+          loadBtn.textContent = "[ Cargar más proyectos + ]";
+          loadBtn.classList.remove('bg-black', 'text-white');
+          loadBtn.classList.add('bg-zinc-100', 'text-black');
+        }
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilustración Editorial — Jacobin Latinoamérica | SUBSUELO</title>
+  <meta name="description" content="Ilustración Editorial — Desarrollo de ilustraciones conceptuales para el N°1 de la revista impresa Jacobin Latinoamérica por SUBSUELO.">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Raleway & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <style>
+    body, h1, h2, h3, h4, h5, h6, button, input, select, textarea, a {
+      font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .hover-lift {
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-4px);
+      border-color: #000000;
+      box-shadow: 0 25px 50px -15px rgba(0, 0, 0, 0.08);
+    }
+    .fade-in {
+      animation: fadeIn 0.3s ease forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body class="selection:bg-black selection:text-white antialiased overflow-x-hidden bg-white text-zinc-950 flex flex-col min-h-screen">
+
+  <!-- 1. TECHNICAL TOP BAR -->
+  <aside aria-label="Información técnica del caso" class="px-6 sm:px-12 py-3 border-b border-zinc-200 bg-zinc-50/90 flex flex-wrap items-center justify-between text-xs font-mono-tech text-zinc-500 uppercase tracking-widest gap-4">
+    <div class="flex items-center gap-4">
+      <span class="flex items-center gap-2 text-zinc-900 font-semibold">
+        <span class="w-2 h-2 rounded-full bg-black animate-ping"></span>
+        SUBSUELO® ARCHIVE
+      </span>
+      <span class="hidden sm:inline text-zinc-300">/</span>
+      <span class="hidden sm:inline text-black font-semibold">CASO 04: ILUSTRACIÓN</span>
+    </div>
+    <div class="flex items-center gap-4">
+      <span>[ ILUSTRACIÓN EDITORIAL // PRINT ]</span>
+      <span class="text-zinc-300">/</span>
+      <span class="text-zinc-900 font-medium">AÑO 2020</span>
+    </div>
+  </aside>
+
+  <!-- 2. BRAND & CASE NAVIGATION BAR -->
+  <header class="px-6 sm:px-12 py-5 sm:py-6 border-b border-zinc-200 bg-white sticky top-0 z-40 backdrop-blur-md bg-white/95">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="index.html" class="flex items-center group" aria-label="SUBSUELO — Volver al Inicio">
+        <img src="images/logo-subsuelo.png" 
+             alt="SUBSUELO — Estudio de Diseño" 
+             class="h-10 sm:h-[50px] w-auto object-contain transition-transform duration-300 group-hover:opacity-85">
+      </a>
+
+      <!-- Case actions -->
+      <div class="flex items-center gap-6 sm:gap-8">
+        <a href="index.html#proyectos" class="text-xs font-mono-tech font-bold uppercase tracking-wider text-zinc-600 hover:text-black transition-colors flex items-center gap-2">
+          <span>&larr;</span>
+          <span class="hidden sm:inline">Volver a</span>
+          <span>Proyectos</span>
+        </a>
+
+        <a href="https://wa.me/5493518077074" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-black text-white font-bold text-xs uppercase tracking-widest hover:bg-zinc-800 transition-colors shadow-sm">
+          Iniciar Proyecto ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. CASE HERO: EDITORIAL ASYMMETRIC HEADER -->
+    <section class="p-6 sm:p-12 lg:py-20 border-b border-zinc-200 bg-white">
+      <div class="max-w-7xl mx-auto space-y-8">
+        
+        <div class="flex items-center gap-4">
+          <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ 04 // ARCHIVO DE CASOS ]</span>
+          <span class="h-px flex-1 bg-zinc-200"></span>
+          <span class="text-xs font-mono-tech uppercase tracking-wider px-3 py-1 rounded bg-zinc-100 text-zinc-800 font-bold border border-zinc-200">
+            ILUSTRACIÓN EDITORIAL
+          </span>
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black text-black leading-[0.96] tracking-tight uppercase max-w-5xl">
+          Ilustración — Jacobin Latinoamérica N°1
+        </h1>
+
+        <p class="text-lg sm:text-xl text-zinc-600 font-normal max-w-3xl leading-relaxed">
+          Serie de ilustraciones editoriales conceptuales desarrolladas para el número inaugural impreso de la revista <strong class="text-black font-semibold">Jacobin Latinoamérica</strong> (<em class="italic">«Capitalismo en Cuarentena»</em>, Primavera Austral 2020), articulando dibujo en línea de precisión, figuración social y geometría técnica.
+        </p>
+
+        <!-- MICRO SPECS STRIP (METADATA) -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 p-6 rounded-2xl bg-zinc-50 border border-zinc-200 font-mono-tech text-xs">
+          <div>
+            <span class="text-zinc-400 block text-[10px] uppercase">Cliente</span>
+            <strong class="text-black font-semibold text-sm">Jacobin Latam</strong>
+            <span class="text-zinc-500 block text-[11px]">Prensa Internacional</span>
+          </div>
+          <div>
+            <span class="text-zinc-400 block text-[10px] uppercase">Disciplina</span>
+            <strong class="text-black font-semibold text-sm">Ilustración</strong>
+            <span class="text-zinc-500 block text-[11px]">Editorial & Concepto</span>
+          </div>
+          <div>
+            <span class="text-zinc-400 block text-[10px] uppercase">Edición</span>
+            <strong class="text-black font-semibold text-sm">Revista N°1</strong>
+            <span class="text-zinc-500 block text-[11px]">Primavera Austral 2020</span>
+          </div>
+          <div>
+            <span class="text-zinc-400 block text-[10px] uppercase">Soporte</span>
+            <strong class="text-black font-semibold text-sm">Edición Impresa</strong>
+            <span class="text-zinc-500 block text-[11px]">Papel / Prensa Cultural</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. MAIN VISUAL SHOWCASE (GALERÍA EDITORIAL DE ILUSTRACIÓN) -->
+    <section class="p-6 sm:p-12 lg:py-20 border-b border-zinc-200 bg-zinc-50/50">
+      <div class="max-w-7xl mx-auto space-y-16">
+
+        <!-- ITEM 1: REGISTRO EN PRENSA IMPRESA (HERO 16:9) -->
+        <article class="space-y-4">
+          <div onclick="openLightbox(0)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm aspect-[16/9] flex items-center justify-center group cursor-zoom-in">
+            <img src="images/ilustracion/ilustracion-portfolio-image-3.jpg" 
+                 alt="Jacobin Latinoamérica N°1 — Registro de ilustraciones en páginas impresas" 
+                 class="w-full h-full object-cover group-hover:scale-[1.015] transition-transform duration-700">
+            
+            <div class="absolute top-5 left-5 px-3 py-1.5 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+              [ 01 // EDICIÓN IMPRESA ]
+            </div>
+            <div class="absolute bottom-5 right-5 px-3 py-1.5 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+              AMPLIAR +
+            </div>
+          </div>
+          <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+            <span>DOBLES PÁGINAS IMPRESAS — JACOBIN LATINOAMÉRICA N°1 «CAPITALISMO EN CUARENTENA»</span>
+            <span class="text-black font-semibold">FIG. 01</span>
+          </div>
+        </article>
+
+        <!-- EDITORIAL INTERLUDE: LENGUAJE GRÁFICO -->
+        <div class="grid md:grid-cols-12 gap-10 items-start py-10 border-y border-zinc-200">
+          <div class="md:col-span-4 space-y-3">
+            <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ LENGUAJE GRÁFICO ]</span>
+            <h3 class="text-3xl font-black text-black uppercase tracking-tight">Línea Fina, Crítica y Geometría</h3>
+          </div>
+          <div class="md:col-span-8 space-y-6 text-base text-zinc-600 leading-relaxed font-normal">
+            <p>
+              Las ilustraciones fueron concebidas para dialogar directamente con la densidad ensayística de <strong>Jacobin Latinoamérica</strong>. A partir de un trazo lineal negro limpio y riguroso, las piezas cruzan retratos de protagonistas sociales y escenas de calle con diagramas isométricos, gráficos económicos y siluetas geométricas, generando un contrapunto visual claro dentro de la grilla editorial en papel.
+            </p>
+            <div class="flex flex-wrap gap-2.5 pt-2 text-[10px] font-mono-tech uppercase">
+              <span class="px-3 py-1.5 rounded bg-white border border-zinc-200 text-zinc-800 font-semibold">Ilustración Editorial</span>
+              <span class="px-3 py-1.5 rounded bg-white border border-zinc-200 text-zinc-800 font-semibold">Línea Monocroma</span>
+              <span class="px-3 py-1.5 rounded bg-white border border-zinc-200 text-zinc-800 font-semibold">Prensa & Ensayo</span>
+              <span class="px-3 py-1.5 rounded bg-white border border-zinc-200 text-zinc-800 font-semibold">Gráfica Conceptual</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITEM 2: DÍPTICO EN LÍNEA & GEOMETRÍA (16:9 FULL WIDTH) -->
+        <article class="space-y-4">
+          <div onclick="openLightbox(1)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm aspect-[16/9] flex items-center justify-center group cursor-zoom-in p-2 sm:p-4">
+            <img src="images/ilustracion/ilustracion-portfolio-image-2.jpg" 
+                 alt="Ilustración editorial — Díptico en línea negra con diagramas isométricos y figuración" 
+                 class="w-full h-full object-contain group-hover:scale-[1.015] transition-transform duration-700">
+            
+            <div class="absolute top-5 left-5 px-3 py-1.5 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+              [ 02 // DÍPTICO EDITORIAL ]
+            </div>
+            <div class="absolute bottom-5 right-5 px-3 py-1.5 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+              AMPLIAR +
+            </div>
+          </div>
+          <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+            <span>COMPOSICIONES EN LÍNEA — RETRATO SOCIAL, DIAGRAMAS ISOMÉTRICOS Y FIGURACIÓN HÍBRIDA</span>
+            <span class="text-black font-semibold">FIG. 02</span>
+          </div>
+        </article>
+
+        <!-- ITEM 3: SERIE VERTICAL DE PERSONAJES + COLOFÓN EDITORIAL (LAYOUT ASIMÉTRICO 7/5) -->
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Portrait Illustration Frame (7 cols, sin recorte) -->
+          <article class="lg:col-span-7 space-y-4">
+            <div onclick="openLightbox(2)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm p-4 sm:p-8 group cursor-zoom-in">
+              <img src="images/ilustracion/ilustracion-portfolio-image-1.jpg" 
+                   alt="Serie de ilustraciones de personajes en tinta negra con acento amarillo" 
+                   class="w-full h-auto object-contain group-hover:scale-[1.015] transition-transform duration-700">
+              
+              <div class="absolute top-5 left-5 px-3 py-1.5 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+                [ 03 // SERIE EN TINTA ]
+              </div>
+              <div class="absolute bottom-5 right-5 px-3 py-1.5 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+                AMPLIAR +
+              </div>
+            </div>
+            <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+              <span>VIÑETAS Y FIGURA COMPLETA — TINTA NEGRA CON ACENTO CROMÁTICO PUNTUAL</span>
+              <span class="text-black font-semibold">FIG. 03</span>
+            </div>
+          </article>
+
+          <!-- Editorial Colophon Sidebar (5 cols) -->
+          <aside class="lg:col-span-5 p-8 rounded-2xl bg-white border border-zinc-200 space-y-8 lg:sticky lg:top-28">
+            <div class="space-y-3">
+              <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ COLOFÓN DE EDICIÓN ]</span>
+              <h3 class="text-2xl sm:text-3xl font-black text-black uppercase tracking-tight">Del Trazado Digital al Papel</h3>
+              <p class="text-sm text-zinc-600 leading-relaxed font-normal">
+                Cada pieza fue resuelta pensando en la materialidad de la revista impresa: contrastes nítidos en negro puro, espacios en blanco respirables para abrazar las columnas de texto y acentos mínimos que guían la lectura de los ensayos.
+              </p>
+            </div>
+
+            <div class="space-y-3 text-xs font-mono-tech border-t border-zinc-100 pt-6">
+              <div class="flex justify-between py-2 border-b border-zinc-100">
+                <span class="text-zinc-400 uppercase">Publicación</span>
+                <span class="text-black font-semibold text-right">Jacobin Latinoamérica</span>
+              </div>
+              <div class="flex justify-between py-2 border-b border-zinc-100">
+                <span class="text-zinc-400 uppercase">Número</span>
+                <span class="text-black font-semibold text-right">N°1 — Edición Inaugural</span>
+              </div>
+              <div class="flex justify-between py-2 border-b border-zinc-100">
+                <span class="text-zinc-400 uppercase">Dossier</span>
+                <span class="text-black font-semibold text-right">Capitalismo en Cuarentena</span>
+              </div>
+              <div class="flex justify-between py-2 border-b border-zinc-100">
+                <span class="text-zinc-400 uppercase">Sección</span>
+                <span class="text-black font-semibold text-right">Tendencias & Economía Política</span>
+              </div>
+              <div class="flex justify-between py-2">
+                <span class="text-zinc-400 uppercase">Técnica</span>
+                <span class="text-black font-semibold text-right">Tinta digital & Geometría</span>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-zinc-50 border border-zinc-200 text-xs text-zinc-600 leading-relaxed">
+              <span class="font-mono-tech text-[10px] text-black font-bold uppercase block mb-1">TIP DE VISUALIZACIÓN</span>
+              Haz clic sobre cualquier ilustración para abrirla en el visor ampliado y recorrer el detalle de línea y las páginas impresas.
+            </div>
+          </aside>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. CASE-TO-CASE NAVIGATION (NEXT / PREV) -->
+    <section class="p-6 sm:p-12 lg:py-16 border-b border-zinc-200 bg-white">
+      <div class="max-w-7xl mx-auto space-y-8">
+        <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-400 uppercase tracking-widest pb-4 border-b border-zinc-100">
+          <span>NAVEGACIÓN ENTRE PROYECTOS</span>
+          <span>CASO 04 / 04</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-8">
+          
+          <!-- Previous Case -->
+          <a href="Mygoals-single-portfolio.html" class="p-8 rounded-2xl border border-zinc-200 bg-zinc-50 hover:bg-zinc-100 hover-lift transition-all group">
+            <span class="text-xs font-mono-tech text-zinc-400 uppercase block">&larr; CASO ANTERIOR</span>
+            <h4 class="text-xl sm:text-2xl font-bold text-black uppercase tracking-tight mt-2 group-hover:underline">
+              Mygoals — Plataforma Web Institucional
+            </h4>
+            <span class="text-xs text-zinc-500 font-mono-tech mt-1 block">DIGITAL / UI</span>
+          </a>
+
+          <!-- Next Case -->
+          <a href="isologotipos-single-portfolio.html" class="p-8 rounded-2xl border border-zinc-200 bg-zinc-50 hover:bg-zinc-100 hover-lift transition-all group text-right">
+            <span class="text-xs font-mono-tech text-zinc-400 uppercase block">CASO SIGUIENTE &rarr;</span>
+            <h4 class="text-xl sm:text-2xl font-bold text-black uppercase tracking-tight mt-2 group-hover:underline">
+              Isologotipos a pedido — Archivo de Marcas
+            </h4>
+            <span class="text-xs text-zinc-500 font-mono-tech mt-1 block">LOGOFOLIO / IDENTIDAD</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER STATEMENT -->
+  <footer class="p-6 sm:p-12 lg:py-20 bg-zinc-950 text-white mt-auto">
+    <div class="max-w-7xl mx-auto space-y-12">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-12 border-b border-zinc-800">
+        <div class="space-y-4 max-w-2xl">
+          <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ 04 // CONTACTO DIRECTO ]</span>
+          <h2 class="text-4xl sm:text-6xl font-black tracking-tight uppercase leading-[0.95]">
+            ¿Conversamos sobre un nuevo proyecto?
+          </h2>
+          <p class="text-sm sm:text-base text-zinc-400">
+            Disponible para encargos de diseño multimedia, ilustración editorial, identidades en movimiento y dossiers interactivos.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+          <a href="mailto:holasubsuelo@gmail.com" class="px-8 py-4 rounded-full bg-white text-black font-bold text-xs uppercase tracking-widest hover:bg-zinc-200 transition-colors text-center shadow-lg">
+            holasubsuelo@gmail.com ↗
+          </a>
+          <a href="https://wa.me/5493518077074" target="_blank" rel="noopener noreferrer" class="px-8 py-4 rounded-full bg-zinc-900 border border-zinc-700 text-white font-bold text-xs uppercase tracking-widest hover:bg-zinc-800 transition-colors text-center">
+            WhatsApp: +54 351 8077074
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between text-xs font-mono-tech text-zinc-500 gap-4">
+        <span>© 2026 SUBSUELO® • MANU • CÓRDOBA, ARGENTINA</span>
+        <div class="flex items-center gap-6">
+          <a href="index.html#proyectos" class="hover:text-white transition-colors">[ PROYECTOS SELECCIONADOS ↑ ]</a>
+          <span>•</span>
+          <a href="index.html" class="hover:text-white transition-colors">[ INICIO ↑ ]</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL (INSPECCIÓN DE ILUSTRACIONES) -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8 fade-in" onclick="closeLightboxOnBg(event)">
+    <div class="max-w-6xl w-full space-y-4">
+      <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-300 uppercase tracking-widest">
+        <span id="lightbox-caption">FIG. 01</span>
+        <div class="flex items-center gap-4">
+          <span id="lightbox-counter">01 / 03</span>
+          <button onclick="closeLightbox()" class="px-3 py-1 rounded border border-zinc-700 hover:bg-white hover:text-black transition-colors cursor-pointer">
+            CERRAR [ESC]
+          </button>
+        </div>
+      </div>
+
+      <div class="relative rounded-xl overflow-hidden bg-white border border-zinc-800">
+        <img id="lightbox-img" src="" alt="" class="w-full h-auto max-h-[82vh] object-contain mx-auto">
+        
+        <button onclick="stepLightbox(-1)" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/80 hover:bg-black text-white font-bold text-lg flex items-center justify-center transition-colors cursor-pointer" title="Anterior">
+          ‹
+        </button>
+        <button onclick="stepLightbox(1)" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/80 hover:bg-black text-white font-bold text-lg flex items-center justify-center transition-colors cursor-pointer" title="Siguiente">
+          ›
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const slides = [
+      { src: 'images/ilustracion/ilustracion-portfolio-image-3.jpg', caption: 'FIG. 01 — DOBLES PÁGINAS IMPRESAS: JACOBIN LATINOAMÉRICA N°1' },
+      { src: 'images/ilustracion/ilustracion-portfolio-image-2.jpg', caption: 'FIG. 02 — DÍPTICO EN LÍNEA: RETRATO SOCIAL Y DIAGRAMAS ISOMÉTRICOS' },
+      { src: 'images/ilustracion/ilustracion-portfolio-image-1.jpg', caption: 'FIG. 03 — SERIE EN TINTA: VIÑETAS Y FIGURA COMPLETA' }
+    ];
+
+    let currentIdx = 0;
+
+    function openLightbox(index) {
+      currentIdx = index;
+      updateLightbox();
+      document.getElementById('lightbox').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function closeLightboxOnBg(e) {
+      if (e.target.id === 'lightbox') closeLightbox();
+    }
+
+    function stepLightbox(dir) {
+      currentIdx = (currentIdx + dir + slides.length) % slides.length;
+      updateLightbox();
+    }
+
+    function updateLightbox() {
+      const item = slides[currentIdx];
+      document.getElementById('lightbox-img').src = item.src;
+      document.getElementById('lightbox-img').alt = item.caption;
+      document.getElementById('lightbox-caption').textContent = item.caption;
+      document.getElementById('lightbox-counter').textContent = `0${currentIdx + 1} / 0${slides.length}`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const lb = document.getElementById('lightbox');
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') stepLightbox(1);
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+    });
+  </script>
+
+</body>
+</html>

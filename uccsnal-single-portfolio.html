@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UCCSNAL — Plataforma Web & Revista Ciencia Digna | SUBSUELO</title>
+  <meta name="description" content="UCCSNAL — Diseño web, dirección editorial digital e interfaz para la Unión de Científicos Comprometidos con la Sociedad y la Naturaleza de América Latina y su Revista Ciencia Digna por SUBSUELO.">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Raleway & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <style>
+    body, h1, h2, h3, h4, h5, h6, button, input, select, textarea, a {
+      font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .hover-lift {
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-4px);
+      border-color: #000000;
+      box-shadow: 0 25px 50px -15px rgba(0, 0, 0, 0.08);
+    }
+    .fade-in {
+      animation: fadeIn 0.3s ease forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body class="selection:bg-black selection:text-white antialiased overflow-x-hidden bg-white text-zinc-950 flex flex-col min-h-screen">
+
+  <!-- 1. TECHNICAL TOP BAR -->
+  <aside aria-label="Información técnica del caso" class="px-6 sm:px-12 py-3 border-b border-zinc-200 bg-zinc-50/90 flex flex-wrap items-center justify-between text-xs font-mono-tech text-zinc-500 uppercase tracking-widest gap-4">
+    <div class="flex items-center gap-4">
+      <span class="flex items-center gap-2 text-zinc-900 font-semibold">
+        <span class="w-2 h-2 rounded-full bg-black animate-ping"></span>
+        SUBSUELO® ARCHIVE
+      </span>
+      <span class="hidden sm:inline text-zinc-300">/</span>
+      <span class="hidden sm:inline text-black font-semibold">CASO 08: UCCSNAL</span>
+    </div>
+    <div class="flex items-center gap-4">
+      <span>[ DISEÑO WEB & EDITORIAL DIGITAL ]</span>
+      <span class="text-zinc-300">/</span>
+      <span class="text-zinc-900 font-medium">AMÉRICA LATINA</span>
+    </div>
+  </aside>
+
+  <!-- 2. BRAND & CASE NAVIGATION BAR -->
+  <header class="px-6 sm:px-12 py-5 sm:py-6 border-b border-zinc-200 bg-white sticky top-0 z-40 backdrop-blur-md bg-white/95">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="index.html" class="flex items-center group" aria-label="SUBSUELO — Volver al Inicio">
+        <img src="images/logo-subsuelo.png" 
+             alt="SUBSUELO — Estudio de Diseño" 
+             class="h-10 sm:h-[50px] w-auto object-contain transition-transform duration-300 group-hover:opacity-85">
+      </a>
+
+      <!-- Case actions -->
+      <div class="flex items-center gap-6 sm:gap-8">
+        <a href="index.html#proyectos" class="text-xs font-mono-tech font-bold uppercase tracking-wider text-zinc-600 hover:text-black transition-colors flex items-center gap-2">
+          <span>&larr;</span>
+          <span class="hidden sm:inline">Volver a</span>
+          <span>Proyectos</span>
+        </a>
+
+        <a href="https://wa.me/5493518077074" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-black text-white font-bold text-xs uppercase tracking-widest hover:bg-zinc-800 transition-colors shadow-sm">
+          Iniciar Proyecto ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. CASE HERO: EDITORIAL ASYMMETRIC HEADER -->
+    <section class="p-6 sm:p-12 lg:py-20 border-b border-zinc-200 bg-white">
+      <div class="max-w-7xl mx-auto space-y-8">
+        
+        <div class="flex items-center gap-4">
+          <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ 08 // ARCHIVO DE CASOS ]</span>
+          <span class="h-px flex-1 bg-zinc-200"></span>
+          <span class="text-xs font-mono-tech uppercase tracking-wider px-3 py-1 rounded bg-zinc-100 text-zinc-800 font-bold border border-zinc-200">
+            WEB & CIENCIA DIGNA
+          </span>
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black text-black leading-[0.96] tracking-tight uppercase max-w-5xl">
+          UCCSNAL — Plataforma Web & Revista Ciencia Digna
+        </h1>
+
+        <p class="text-lg sm:text-xl text-zinc-600 font-normal max-w-3xl leading-relaxed">
+          Diseño web y arquitectura editorial digital para la <strong class="text-black font-semibold">Unión de Científicos Comprometidos con la Sociedad y la Naturaleza de América Latina (UCCSNAL)</strong>, red regional creada en homenaje al Dr. Andrés Carrasco para impulsar una ciencia crítica, independiente y en diálogo con los territorios, junto al portal de su publicación periódica <strong class="text-black font-semibold">Revista Ciencia Digna</strong>.
+        </p>
+
+        <!-- MICRO SPECS STRIP (METADATA) -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 p-6 rounded-2xl bg-zinc-50 border border-zinc-200 font-mono-tech text-xs">
+          <div>
+            <span class="text-zinc-400 block text-[10px] uppercase">Organización</span>
+            <strong class="text-black font-semibold text-sm">UCCSNAL</strong>
+            <span class="text-zinc-500 block text-[11px]">Red Científica Regional</span>
+          </div>
+          <div>
+            <span class="text-zinc-400 block text-[10px] uppercase">Disciplina</span>
+            <strong class="text-black font-semibold text-sm">Diseño Web & UI</strong>
+            <span class="text-zinc-500 block text-[11px]">Portal & Publicación Digital</span>
+          </div>
+          <div>
+            <span class="text-zinc-400 block text-[10px] uppercase">Alcance</span>
+            <strong class="text-black font-semibold text-sm">América Latina</strong>
+            <span class="text-zinc-500 block text-[11px]">Ciencia, Ambiente & Territorios</span>
+          </div>
+          <div class="flex flex-col justify-center">
+            <span class="text-zinc-400 block text-[10px] uppercase mb-1.5">Sitio Oficial</span>
+            <a href="https://uccsnal.org/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-black text-white text-xs font-bold uppercase tracking-wider hover:bg-zinc-800 transition-colors w-fit shadow-xs">
+              <span>uccsnal.org</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. MAIN VISUAL SHOWCASE (SECUENCIA ESTRICTA 01 → 02 → 03 → 04) -->
+    <section class="p-6 sm:p-12 lg:py-20 border-b border-zinc-200 bg-zinc-50/50">
+      <div class="max-w-7xl mx-auto space-y-16">
+
+        <!-- 01: PORTADA PRINCIPAL -->
+        <article class="space-y-4">
+          <div onclick="openLightbox(0)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm aspect-[16/9] flex items-center justify-center group cursor-zoom-in">
+            <img src="images/uccsnal/uccsnal-01-home.jpg" 
+                 alt="UCCSNAL — Portada principal: Al servicio de la ciencia digna" 
+                 class="w-full h-full object-contain bg-white group-hover:scale-[1.015] transition-transform duration-700">
+            
+            <div class="absolute top-5 left-5 px-3 py-1.5 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+              [ 01 // PORTADA PRINCIPAL ]
+            </div>
+            <div class="absolute bottom-5 right-5 px-3 py-1.5 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+              AMPLIAR +
+            </div>
+          </div>
+          <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+            <span>HERO INSTITUCIONAL — «LATINOAMÉRICA UNIDA: AL SERVICIO DE LA CIENCIA DIGNA»</span>
+            <span class="text-black font-semibold">FIG. 01</span>
+          </div>
+        </article>
+
+        <!-- EDITORIAL INTERLUDE: CONCEPTO & SISTEMA VISUAL -->
+        <div class="grid md:grid-cols-12 gap-10 items-start py-10 border-y border-zinc-200">
+          <div class="md:col-span-5 space-y-3">
+            <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ DIRECCIÓN EDITORIAL DIGITAL ]</span>
+            <h3 class="text-3xl font-black text-black uppercase tracking-tight">Ciencia Crítica, Territorios y Saberes</h3>
+            <p class="text-sm text-zinc-600 leading-relaxed font-normal pt-2">
+              El sitio de la <strong>UCCSNAL</strong> equilibra el rigor académico de una red de investigadores latinoamericanos con una estética luminosa, humana y territorial. A través de fotografía documental de gran formato, citas editoriales de referentes como el <strong>Dr. Andrés Carrasco</strong> y <strong>Oscar Varsavsky</strong>, y accesos claros a documentos y convocatorias, la interfaz articula el diálogo entre ciencia independiente y comunidades del continente.
+            </p>
+          </div>
+
+          <!-- UI Kit Card -->
+          <div class="md:col-span-7 p-6 sm:p-8 rounded-2xl bg-white border border-zinc-200 space-y-6">
+            <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-400 uppercase pb-3 border-b border-zinc-100">
+              <span>PALETA TERRITORIAL & COMPONENTES</span>
+              <span class="text-black font-semibold">SISTEMA UI</span>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 font-mono-tech text-[11px]">
+              <div class="space-y-2">
+                <div class="h-12 rounded-lg border border-zinc-200" style="background-color: #F4B915;"></div>
+                <div>
+                  <span class="block font-bold text-black">MAÍZ CTA</span>
+                  <span class="text-zinc-400">#F4B915</span>
+                </div>
+              </div>
+              <div class="space-y-2">
+                <div class="h-12 rounded-lg border border-zinc-200" style="background-color: #2EB86A;"></div>
+                <div>
+                  <span class="block font-bold text-black">VERDE ABYA</span>
+                  <span class="text-zinc-400">#2EB86A</span>
+                </div>
+              </div>
+              <div class="space-y-2">
+                <div class="h-12 rounded-lg border border-zinc-200" style="background-color: #F04E30;"></div>
+                <div>
+                  <span class="block font-bold text-black">TIERRA ROJA</span>
+                  <span class="text-zinc-400">#F04E30</span>
+                </div>
+              </div>
+              <div class="space-y-2">
+                <div class="h-12 rounded-lg border border-zinc-200" style="background-color: #14365D;"></div>
+                <div>
+                  <span class="block font-bold text-black">AZUL ANDINO</span>
+                  <span class="text-zinc-400">#14365D</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2.5 pt-4 border-t border-zinc-100 text-[10px] font-mono-tech uppercase">
+              <span class="px-3 py-1.5 rounded bg-zinc-50 border border-zinc-200 text-zinc-800 font-semibold">Diseño Web</span>
+              <span class="px-3 py-1.5 rounded bg-zinc-50 border border-zinc-200 text-zinc-800 font-semibold">Revista Digital</span>
+              <span class="px-3 py-1.5 rounded bg-zinc-50 border border-zinc-200 text-zinc-800 font-semibold">Dirección de Arte</span>
+              <span class="px-3 py-1.5 rounded bg-zinc-50 border border-zinc-200 text-zinc-800 font-semibold">Comunicación Científica</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02: COSMOVISIÓN / CITA DR. ANDRÉS CARRASCO -->
+        <article class="space-y-4">
+          <div onclick="openLightbox(1)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm aspect-[16/9] flex items-center justify-center group cursor-zoom-in">
+            <img src="images/uccsnal/uccsnal-02-cosmovision.jpg" 
+                 alt="UCCSNAL — Sección Desde nuestra propia cosmovisión, cita del Dr. Andrés Carrasco" 
+                 class="w-full h-full object-contain bg-white group-hover:scale-[1.015] transition-transform duration-700">
+            
+            <div class="absolute top-5 left-5 px-3 py-1.5 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+              [ 02 // MANIFIESTO & COSMOVISIÓN ]
+            </div>
+            <div class="absolute bottom-5 right-5 px-3 py-1.5 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+              AMPLIAR +
+            </div>
+          </div>
+          <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+            <span>«DESDE NUESTRA PROPIA COSMOVISIÓN» — HOMENAJE AL DR. ANDRÉS CARRASCO & COMPOSICIÓN GRÁFICA</span>
+            <span class="text-black font-semibold">FIG. 02</span>
+          </div>
+        </article>
+
+        <!-- 03: CONVOCATORIA / CITA OSCAR VARSAVSKY -->
+        <article class="space-y-4">
+          <div onclick="openLightbox(2)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm aspect-[16/9] flex items-center justify-center group cursor-zoom-in">
+            <img src="images/uccsnal/uccsnal-03-convocatoria.jpg" 
+                 alt="UCCSNAL — Cita de Oscar Varsavsky y convocatoria de producciones para Revista Ciencia Digna" 
+                 class="w-full h-full object-contain bg-white group-hover:scale-[1.015] transition-transform duration-700">
+            
+            <div class="absolute top-5 left-5 px-3 py-1.5 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+              [ 03 // CONVOCATORIA & PRODUCCIONES ]
+            </div>
+            <div class="absolute bottom-5 right-5 px-3 py-1.5 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+              AMPLIAR +
+            </div>
+          </div>
+          <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+            <span>CITA DE OSCAR VARSAVSKY & CONVOCATORIA ABIERTA A INVESTIGACIONES DE ABYA YALA</span>
+            <span class="text-black font-semibold">FIG. 03</span>
+          </div>
+        </article>
+
+        <!-- 04: PORTADA REVISTA CIENCIA DIGNA -->
+        <article class="space-y-4">
+          <div onclick="openLightbox(3)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm aspect-[16/9] flex items-center justify-center group cursor-zoom-in">
+            <img src="images/uccsnal/uccsnal-04-ciencia-digna.jpg" 
+                 alt="Revista Ciencia Digna — Publicación científica latinoamericana de la UCCSNAL, Vol. 1 Nro. 1" 
+                 class="w-full h-full object-contain bg-white group-hover:scale-[1.015] transition-transform duration-700">
+            
+            <div class="absolute top-5 left-5 px-3 py-1.5 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+              [ 04 // REVISTA CIENCIA DIGNA ]
+            </div>
+            <div class="absolute bottom-5 right-5 px-3 py-1.5 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+              AMPLIAR +
+            </div>
+          </div>
+          <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+            <span>PUBLICACIÓN CIENTÍFICA LATINOAMERICANA — REVISTA CIENCIA DIGNA (MAYO 2020, VOL. 1 NRO. 1)</span>
+            <span class="text-black font-semibold">FIG. 04</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 5. CASE-TO-CASE NAVIGATION (NEXT / PREV) -->
+    <section class="p-6 sm:p-12 lg:py-16 border-b border-zinc-200 bg-white">
+      <div class="max-w-7xl mx-auto space-y-8">
+        <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-400 uppercase tracking-widest pb-4 border-b border-zinc-100">
+          <span>NAVEGACIÓN ENTRE PROYECTOS</span>
+          <span>CASO 08 / 08</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-8">
+          
+          <!-- Previous Case -->
+          <a href="usina-single-portfolio.html" class="p-8 rounded-2xl border border-zinc-200 bg-zinc-50 hover:bg-zinc-100 hover-lift transition-all group">
+            <span class="text-xs font-mono-tech text-zinc-400 uppercase block">&larr; CASO ANTERIOR</span>
+            <h4 class="text-xl sm:text-2xl font-bold text-black uppercase tracking-tight mt-2 group-hover:underline">
+              Usina de Arte — Identidad & Gráfica de Muestras
+            </h4>
+            <span class="text-xs text-zinc-500 font-mono-tech mt-1 block">EDITORIAL / CULTURA</span>
+          </a>
+
+          <!-- Next Case -->
+          <a href="isep10-single-portfolio.html" class="p-8 rounded-2xl border border-zinc-200 bg-zinc-50 hover:bg-zinc-100 hover-lift transition-all group text-right">
+            <span class="text-xs font-mono-tech text-zinc-400 uppercase block">CASO SIGUIENTE &rarr;</span>
+            <h4 class="text-xl sm:text-2xl font-bold text-black uppercase tracking-tight mt-2 group-hover:underline">
+              ISEP — Diseño Multimedia & Contenidos
+            </h4>
+            <span class="text-xs text-zinc-500 font-mono-tech mt-1 block">MULTIMEDIA / MOTION</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER STATEMENT -->
+  <footer class="p-6 sm:p-12 lg:py-20 bg-zinc-950 text-white mt-auto">
+    <div class="max-w-7xl mx-auto space-y-12">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-12 border-b border-zinc-800">
+        <div class="space-y-4 max-w-2xl">
+          <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ 04 // CONTACTO DIRECTO ]</span>
+          <h2 class="text-4xl sm:text-6xl font-black tracking-tight uppercase leading-[0.95]">
+            ¿Conversamos sobre un nuevo proyecto?
+          </h2>
+          <p class="text-sm sm:text-base text-zinc-400">
+            Disponible para encargos de diseño web, publicaciones digitales, diseño editorial e identidades multimedia.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+          <a href="mailto:holasubsuelo@gmail.com" class="px-8 py-4 rounded-full bg-white text-black font-bold text-xs uppercase tracking-widest hover:bg-zinc-200 transition-colors text-center shadow-lg">
+            holasubsuelo@gmail.com ↗
+          </a>
+          <a href="https://wa.me/5493518077074" target="_blank" rel="noopener noreferrer" class="px-8 py-4 rounded-full bg-zinc-900 border border-zinc-700 text-white font-bold text-xs uppercase tracking-widest hover:bg-zinc-800 transition-colors text-center">
+            WhatsApp: +54 351 8077074
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between text-xs font-mono-tech text-zinc-500 gap-4">
+        <span>© 2026 SUBSUELO® • MANU • CÓRDOBA, ARGENTINA</span>
+        <div class="flex items-center gap-6">
+          <a href="index.html#proyectos" class="hover:text-white transition-colors">[ PROYECTOS SELECCIONADOS ↑ ]</a>
+          <span>•</span>
+          <a href="index.html" class="hover:text-white transition-colors">[ INICIO ↑ ]</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL (INSPECCIÓN DE PANTALLAS) -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8 fade-in" onclick="closeLightboxOnBg(event)">
+    <div class="max-w-6xl w-full space-y-4">
+      <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-300 uppercase tracking-widest">
+        <span id="lightbox-caption">FIG. 01</span>
+        <div class="flex items-center gap-4">
+          <span id="lightbox-counter">01 / 04</span>
+          <button onclick="closeLightbox()" class="px-3 py-1 rounded border border-zinc-700 hover:bg-white hover:text-black transition-colors cursor-pointer">
+            CERRAR [ESC]
+          </button>
+        </div>
+      </div>
+
+      <div class="relative rounded-xl overflow-hidden bg-zinc-950 border border-zinc-800">
+        <img id="lightbox-img" src="" alt="" class="w-full h-auto max-h-[82vh] object-contain mx-auto">
+        
+        <button onclick="stepLightbox(-1)" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/80 hover:bg-white hover:text-black text-white font-bold text-lg flex items-center justify-center transition-colors cursor-pointer" title="Anterior">
+          ‹
+        </button>
+        <button onclick="stepLightbox(1)" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/80 hover:bg-white hover:text-black text-white font-bold text-lg flex items-center justify-center transition-colors cursor-pointer" title="Siguiente">
+          ›
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const slides = [
+      { src: 'images/uccsnal/uccsnal-01-home.jpg', caption: 'FIG. 01 — PORTADA PRINCIPAL: AL SERVICIO DE LA CIENCIA DIGNA' },
+      { src: 'images/uccsnal/uccsnal-02-cosmovision.jpg', caption: 'FIG. 02 — DESDE NUESTRA PROPIA COSMOVISIÓN: DR. ANDRÉS CARRASCO' },
+      { src: 'images/uccsnal/uccsnal-03-convocatoria.jpg', caption: 'FIG. 03 — OSCAR VARSAVSKY & CONVOCATORIA DE PRODUCCIONES' },
+      { src: 'images/uccsnal/uccsnal-04-ciencia-digna.jpg', caption: 'FIG. 04 — PORTADA REVISTA CIENCIA DIGNA (VOL. 1 NRO. 1)' }
+    ];
+
+    let currentIdx = 0;
+
+    function openLightbox(index) {
+      currentIdx = index;
+      updateLightbox();
+      document.getElementById('lightbox').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function closeLightboxOnBg(e) {
+      if (e.target.id === 'lightbox') closeLightbox();
+    }
+
+    function stepLightbox(dir) {
+      currentIdx = (currentIdx + dir + slides.length) % slides.length;
+      updateLightbox();
+    }
+
+    function updateLightbox() {
+      const item = slides[currentIdx];
+      document.getElementById('lightbox-img').src = item.src;
+      document.getElementById('lightbox-img').alt = item.caption;
+      document.getElementById('lightbox-caption').textContent = item.caption;
+      document.getElementById('lightbox-counter').textContent = `0${currentIdx + 1} / 0${slides.length}`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const lb = document.getElementById('lightbox');
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') stepLightbox(1);
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+    });
+  </script>
+
+</body>
+</html>

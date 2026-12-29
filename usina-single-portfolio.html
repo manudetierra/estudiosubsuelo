@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>USINA DE ARTE — Identidad & Gráfica de Muestras | SUBSUELO</title>
+  <meta name="description" content="Usina de Arte — Diseño de identidad, afiches y catálogos comerciales desplegables para productora de artistas contemporáneos en Córdoba por SUBSUELO.">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Raleway & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <style>
+    body, h1, h2, h3, h4, h5, h6, button, input, select, textarea, a {
+      font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .hover-lift {
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-4px);
+      border-color: #000000;
+      box-shadow: 0 25px 50px -15px rgba(0, 0, 0, 0.08);
+    }
+    .fade-in {
+      animation: fadeIn 0.3s ease forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body class="selection:bg-black selection:text-white antialiased overflow-x-hidden bg-white text-zinc-950 flex flex-col min-h-screen">
+
+  <!-- 1. TECHNICAL TOP BAR -->
+  <aside aria-label="Información técnica del caso" class="px-6 sm:px-12 py-3 border-b border-zinc-200 bg-zinc-50/90 flex flex-wrap items-center justify-between text-xs font-mono-tech text-zinc-500 uppercase tracking-widest gap-4">
+    <div class="flex items-center gap-4">
+      <span class="flex items-center gap-2 text-zinc-900 font-semibold">
+        <span class="w-2 h-2 rounded-full bg-black animate-ping"></span>
+        SUBSUELO® ARCHIVE
+      </span>
+      <span class="hidden sm:inline text-zinc-300">/</span>
+      <span class="hidden sm:inline text-black font-semibold">CASO 07: USINA DE ARTE</span>
+    </div>
+    <div class="flex items-center gap-4">
+      <span>[ GESTIÓN CULTURAL & EDITORIAL ]</span>
+      <span class="text-zinc-300">/</span>
+      <span class="text-zinc-900 font-medium">CÓRDOBA, AR</span>
+    </div>
+  </aside>
+
+  <!-- 2. BRAND & CASE NAVIGATION BAR -->
+  <header class="px-6 sm:px-12 py-5 sm:py-6 border-b border-zinc-200 bg-white sticky top-0 z-40 backdrop-blur-md bg-white/95">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="index.html" class="flex items-center group" aria-label="SUBSUELO — Volver al Inicio">
+        <img src="images/logo-subsuelo.png" 
+             alt="SUBSUELO — Estudio de Diseño" 
+             class="h-10 sm:h-[50px] w-auto object-contain transition-transform duration-300 group-hover:opacity-85">
+      </a>
+
+      <!-- Case actions -->
+      <div class="flex items-center gap-6 sm:gap-8">
+        <a href="index.html#proyectos" class="text-xs font-mono-tech font-bold uppercase tracking-wider text-zinc-600 hover:text-black transition-colors flex items-center gap-2">
+          <span>&larr;</span>
+          <span class="hidden sm:inline">Volver a</span>
+          <span>Proyectos</span>
+        </a>
+
+        <a href="https://wa.me/5493518077074" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-black text-white font-bold text-xs uppercase tracking-widest hover:bg-zinc-800 transition-colors shadow-sm">
+          Iniciar Proyecto ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. CASE HERO: EDITORIAL ASYMMETRIC HEADER -->
+    <section class="p-6 sm:p-12 lg:py-20 border-b border-zinc-200 bg-white">
+      <div class="max-w-7xl mx-auto space-y-8">
+        
+        <div class="flex items-center gap-4">
+          <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ 07 // ARCHIVO DE CASOS ]</span>
+          <span class="h-px flex-1 bg-zinc-200"></span>
+          <span class="text-xs font-mono-tech uppercase tracking-wider px-3 py-1 rounded bg-zinc-100 text-zinc-800 font-bold border border-zinc-200">
+            EDITORIAL & CULTURA
+          </span>
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black text-black leading-[0.96] tracking-tight uppercase max-w-5xl">
+          Usina de Arte — Identidad & Gráfica de Muestras
+        </h1>
+
+        <p class="text-lg sm:text-xl text-zinc-600 font-normal max-w-3xl leading-relaxed">
+          Diseño de identidad visual, afiches de difusión y catálogos desplegables para <strong class="text-black font-semibold">Usina de Arte</strong>, productora de artistas con base en Córdoba orientada a acompañar procesos creativos, dar a conocer, visibilizar y comercializar obras de arte contemporáneo local.
+        </p>
+
+        <!-- MICRO SPECS STRIP (METADATA) -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 p-6 rounded-2xl bg-zinc-50 border border-zinc-200 font-mono-tech text-xs">
+          <div>
+            <span class="text-zinc-400 block text-[10px] uppercase">Cliente</span>
+            <strong class="text-black font-semibold text-sm">Usina de Arte</strong>
+            <span class="text-zinc-500 block text-[11px]">Productora de Artistas</span>
+          </div>
+          <div>
+            <span class="text-zinc-400 block text-[10px] uppercase">Disciplina</span>
+            <strong class="text-black font-semibold text-sm">Diseño Editorial</strong>
+            <span class="text-zinc-500 block text-[11px]">Identidad, Afiches & Catálogos</span>
+          </div>
+          <div>
+            <span class="text-zinc-400 block text-[10px] uppercase">Ciclo de Muestras</span>
+            <strong class="text-black font-semibold text-sm">El Gran Vidrio</strong>
+            <span class="text-zinc-500 block text-[11px]">Dante Montich & Gustavo Piñero</span>
+          </div>
+          <div>
+            <span class="text-zinc-400 block text-[10px] uppercase">Territorio</span>
+            <strong class="text-black font-semibold text-sm">Arte Contemporáneo</strong>
+            <span class="text-zinc-500 block text-[11px]">Córdoba, Argentina</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. MAIN VISUAL SHOWCASE (AFICHES Y CATÁLOGOS DE EXPOSICIONES) -->
+    <section class="p-6 sm:p-12 lg:py-20 border-b border-zinc-200 bg-zinc-50/50">
+      <div class="max-w-7xl mx-auto space-y-16">
+
+        <!-- ITEM 1: SISTEMA DE AFICHES E INVITACIONES (FULL-WIDTH 16:9) -->
+        <article class="space-y-4">
+          <div onclick="openLightbox(0)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm aspect-[16/9] flex items-center justify-center group cursor-zoom-in p-2 sm:p-4">
+            <img src="images/usina/usina-01-afiches.jpg" 
+                 alt="Usina de Arte — Afiches e invitaciones para las muestras de Gustavo Piñero y Dante Montich en El Gran Vidrio" 
+                 class="w-full h-full object-contain group-hover:scale-[1.015] transition-transform duration-700">
+            
+            <div class="absolute top-5 left-5 px-3 py-1.5 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+              [ 01 // AFICHES & DIFUSIÓN ]
+            </div>
+            <div class="absolute bottom-5 right-5 px-3 py-1.5 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+              AMPLIAR +
+            </div>
+          </div>
+          <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+            <span>SISTEMA DE AFICHES E INVITACIONES — CICLO DE EXPOSICIONES EN EL GRAN VIDRIO</span>
+            <span class="text-black font-semibold">FIG. 01</span>
+          </div>
+        </article>
+
+        <!-- EDITORIAL INTERLUDE: CONCEPTO DEL PROYECTO -->
+        <div class="grid md:grid-cols-12 gap-10 items-start py-10 border-y border-zinc-200">
+          <div class="md:col-span-4 space-y-3">
+            <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ SISTEMA EDITORIAL ]</span>
+            <h3 class="text-3xl font-black text-black uppercase tracking-tight">Visibilizar y Comercializar el Arte Local</h3>
+          </div>
+          <div class="md:col-span-8 space-y-6 text-base text-zinc-600 leading-relaxed font-normal">
+            <p>
+              Para <strong>Usina de Arte</strong> se diseñó una arquitectura gráfica capaz de convivir con la singularidad estética de cada artista plástico sin perder cohesión institucional. A partir de su signo marcario —un cubo con la «U» y una llave a cuerda que evoca la puesta en marcha de la producción creativa—, cada muestra despliega un afiche y un tríptico catálogo impreso que integra texto curatorial, biografía, fotografía de obra y fichas comerciales (técnica, dimensiones y valor) orientadas a acercar las artes visuales al público y coleccionistas.
+            </p>
+            <div class="flex flex-wrap gap-2.5 pt-2 text-[10px] font-mono-tech uppercase">
+              <span class="px-3 py-1.5 rounded bg-white border border-zinc-200 text-zinc-800 font-semibold">Gestión Cultural</span>
+              <span class="px-3 py-1.5 rounded bg-white border border-zinc-200 text-zinc-800 font-semibold">Catálogos Impresos</span>
+              <span class="px-3 py-1.5 rounded bg-white border border-zinc-200 text-zinc-800 font-semibold">Trípticos Desplegables</span>
+              <span class="px-3 py-1.5 rounded bg-white border border-zinc-200 text-zinc-800 font-semibold">Identidad Visual</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- MUESTRA 01: DANTE MONTICH EN EL GRAN VIDRIO -->
+        <div class="space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ EXPOSICIÓN 01 // PINTURA ]</span>
+              <h3 class="text-2xl sm:text-3xl font-black text-black uppercase tracking-tight mt-1">Dante Montich — «Breve Historia de la Pintura»</h3>
+            </div>
+            <span class="text-xs font-mono-tech text-zinc-500 uppercase">EL GRAN VIDRIO • TRÍPTICO CATÁLOGO</span>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-10">
+            <!-- Montich Exterior -->
+            <article class="space-y-4">
+              <div onclick="openLightbox(1)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm aspect-[16/9] flex items-center justify-center group cursor-zoom-in p-2">
+                <img src="images/usina/usina-02-montich-ext.jpg" 
+                     alt="Tríptico exterior — Dante Montich en El Gran Vidrio" 
+                     class="w-full h-full object-contain group-hover:scale-[1.015] transition-transform duration-700">
+                
+                <div class="absolute top-4 left-4 px-3 py-1 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+                  [ 02 // TRÍPTICO EXTERIOR ]
+                </div>
+                <div class="absolute bottom-4 right-4 px-2.5 py-1 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+                  AMPLIAR +
+                </div>
+              </div>
+              <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+                <span>TAPA, TEXTO CURATORIAL «IMAGEN PRESENTE» Y PRESENTACIÓN USINA</span>
+                <span class="text-black font-semibold">FIG. 02</span>
+              </div>
+            </article>
+
+            <!-- Montich Interior -->
+            <article class="space-y-4">
+              <div onclick="openLightbox(2)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm aspect-[16/9] flex items-center justify-center group cursor-zoom-in p-2">
+                <img src="images/usina/usina-03-montich-int.jpg" 
+                     alt="Tríptico interior — Catálogo comercial de obras de Dante Montich" 
+                     class="w-full h-full object-contain group-hover:scale-[1.015] transition-transform duration-700">
+                
+                <div class="absolute top-4 left-4 px-3 py-1 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+                  [ 03 // CATÁLOGO INTERIOR ]
+                </div>
+                <div class="absolute bottom-4 right-4 px-2.5 py-1 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+                  AMPLIAR +
+                </div>
+              </div>
+              <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+                <span>DESPLEGABLE COMERCIAL — OBRAS, TÉCNICAS Y FICHAS DE VENTA</span>
+                <span class="text-black font-semibold">FIG. 03</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- MUESTRA 02: GUSTAVO PIÑERO — SIMULACRO -->
+        <div class="space-y-6 pt-6 border-t border-zinc-200">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ EXPOSICIÓN 02 // ESCULTURA & OBJETOS ]</span>
+              <h3 class="text-2xl sm:text-3xl font-black text-black uppercase tracking-tight mt-1">Gustavo Piñero — «Simulacro»</h3>
+            </div>
+            <span class="text-xs font-mono-tech text-zinc-500 uppercase">EL GRAN VIDRIO • TRÍPTICO CATÁLOGO</span>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-10">
+            <!-- Piñero Exterior -->
+            <article class="space-y-4">
+              <div onclick="openLightbox(3)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm aspect-[16/9] flex items-center justify-center group cursor-zoom-in p-2">
+                <img src="images/usina/usina-04-pinero-ext.jpg" 
+                     alt="Tríptico exterior — Simulacro de Gustavo Piñero en El Gran Vidrio" 
+                     class="w-full h-full object-contain group-hover:scale-[1.015] transition-transform duration-700">
+                
+                <div class="absolute top-4 left-4 px-3 py-1 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+                  [ 04 // TRÍPTICO EXTERIOR ]
+                </div>
+                <div class="absolute bottom-4 right-4 px-2.5 py-1 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+                  AMPLIAR +
+                </div>
+              </div>
+              <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+                <span>TAPA «SIMULACRO», TEXTO «EXORCISMO POP» Y CONTRATAPA</span>
+                <span class="text-black font-semibold">FIG. 04</span>
+              </div>
+            </article>
+
+            <!-- Piñero Interior -->
+            <article class="space-y-4">
+              <div onclick="openLightbox(4)" class="relative rounded-2xl overflow-hidden border border-zinc-200 bg-white shadow-sm aspect-[16/9] flex items-center justify-center group cursor-zoom-in p-2">
+                <img src="images/usina/usina-05-pinero-int.jpg" 
+                     alt="Tríptico interior — Catálogo comercial de obras de Gustavo Piñero" 
+                     class="w-full h-full object-contain group-hover:scale-[1.015] transition-transform duration-700">
+                
+                <div class="absolute top-4 left-4 px-3 py-1 rounded bg-black text-white font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+                  [ 05 // CATÁLOGO INTERIOR ]
+                </div>
+                <div class="absolute bottom-4 right-4 px-2.5 py-1 rounded bg-black/80 text-white font-mono-tech text-[10px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+                  AMPLIAR +
+                </div>
+              </div>
+              <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-500 px-1">
+                <span>CATÁLOGO DE ESCULTURAS EN CARTAPESTA, BIOGRAFÍA Y FICHAS</span>
+                <span class="text-black font-semibold">FIG. 05</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. CASE-TO-CASE NAVIGATION (NEXT / PREV) -->
+    <section class="p-6 sm:p-12 lg:py-16 border-b border-zinc-200 bg-white">
+      <div class="max-w-7xl mx-auto space-y-8">
+        <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-400 uppercase tracking-widest pb-4 border-b border-zinc-100">
+          <span>NAVEGACIÓN ENTRE PROYECTOS</span>
+          <span>CASO 07 / 07</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-8">
+          
+          <!-- Previous Case -->
+          <a href="samadhi-single-portfolio.html" class="p-8 rounded-2xl border border-zinc-200 bg-zinc-50 hover:bg-zinc-100 hover-lift transition-all group">
+            <span class="text-xs font-mono-tech text-zinc-400 uppercase block">&larr; CASO ANTERIOR</span>
+            <h4 class="text-xl sm:text-2xl font-bold text-black uppercase tracking-tight mt-2 group-hover:underline">
+              Samadhi Productora — Sitio Web & Sistema Visual
+            </h4>
+            <span class="text-xs text-zinc-500 font-mono-tech mt-1 block">WEB / AUDIOVISUAL</span>
+          </a>
+
+          <!-- Next Case -->
+          <a href="uccsnal-single-portfolio.html" class="p-8 rounded-2xl border border-zinc-200 bg-zinc-50 hover:bg-zinc-100 hover-lift transition-all group text-right">
+            <span class="text-xs font-mono-tech text-zinc-400 uppercase block">CASO SIGUIENTE &rarr;</span>
+            <h4 class="text-xl sm:text-2xl font-bold text-black uppercase tracking-tight mt-2 group-hover:underline">
+              UCCSNAL — Plataforma Web & Revista Ciencia Digna
+            </h4>
+            <span class="text-xs text-zinc-500 font-mono-tech mt-1 block">WEB / CIENCIA DIGNA</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER STATEMENT -->
+  <footer class="p-6 sm:p-12 lg:py-20 bg-zinc-950 text-white mt-auto">
+    <div class="max-w-7xl mx-auto space-y-12">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-12 border-b border-zinc-800">
+        <div class="space-y-4 max-w-2xl">
+          <span class="text-xs font-mono-tech uppercase tracking-widest text-zinc-400 font-semibold">[ 04 // CONTACTO DIRECTO ]</span>
+          <h2 class="text-4xl sm:text-6xl font-black tracking-tight uppercase leading-[0.95]">
+            ¿Conversamos sobre un nuevo proyecto?
+          </h2>
+          <p class="text-sm sm:text-base text-zinc-400">
+            Disponible para encargos de diseño editorial, identidad cultural, catálogos de arte y diseño multimedia.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+          <a href="mailto:holasubsuelo@gmail.com" class="px-8 py-4 rounded-full bg-white text-black font-bold text-xs uppercase tracking-widest hover:bg-zinc-200 transition-colors text-center shadow-lg">
+            holasubsuelo@gmail.com ↗
+          </a>
+          <a href="https://wa.me/5493518077074" target="_blank" rel="noopener noreferrer" class="px-8 py-4 rounded-full bg-zinc-900 border border-zinc-700 text-white font-bold text-xs uppercase tracking-widest hover:bg-zinc-800 transition-colors text-center">
+            WhatsApp: +54 351 8077074
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between text-xs font-mono-tech text-zinc-500 gap-4">
+        <span>© 2026 SUBSUELO® • MANU • CÓRDOBA, ARGENTINA</span>
+        <div class="flex items-center gap-6">
+          <a href="index.html#proyectos" class="hover:text-white transition-colors">[ PROYECTOS SELECCIONADOS ↑ ]</a>
+          <span>•</span>
+          <a href="index.html" class="hover:text-white transition-colors">[ INICIO ↑ ]</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL (INSPECCIÓN DE CATÁLOGOS Y AFICHES) -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8 fade-in" onclick="closeLightboxOnBg(event)">
+    <div class="max-w-6xl w-full space-y-4">
+      <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-300 uppercase tracking-widest">
+        <span id="lightbox-caption">FIG. 01</span>
+        <div class="flex items-center gap-4">
+          <span id="lightbox-counter">01 / 05</span>
+          <button onclick="closeLightbox()" class="px-3 py-1 rounded border border-zinc-700 hover:bg-white hover:text-black transition-colors cursor-pointer">
+            CERRAR [ESC]
+          </button>
+        </div>
+      </div>
+
+      <div class="relative rounded-xl overflow-hidden bg-white border border-zinc-800">
+        <img id="lightbox-img" src="" alt="" class="w-full h-auto max-h-[82vh] object-contain mx-auto">
+        
+        <button onclick="stepLightbox(-1)" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/80 hover:bg-black text-white font-bold text-lg flex items-center justify-center transition-colors cursor-pointer" title="Anterior">
+          ‹
+        </button>
+        <button onclick="stepLightbox(1)" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/80 hover:bg-black text-white font-bold text-lg flex items-center justify-center transition-colors cursor-pointer" title="Siguiente">
+          ›
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const slides = [
+      { src: 'images/usina/usina-01-afiches.jpg', caption: 'FIG. 01 — AFICHES E INVITACIONES: CICLO DE MUESTRAS EN EL GRAN VIDRIO' },
+      { src: 'images/usina/usina-02-montich-ext.jpg', caption: 'FIG. 02 — DANTE MONTICH: TRÍPTICO EXTERIOR Y TEXTO CURATORIAL' },
+      { src: 'images/usina/usina-03-montich-int.jpg', caption: 'FIG. 03 — DANTE MONTICH: CATÁLOGO COMERCIAL INTERIOR' },
+      { src: 'images/usina/usina-04-pinero-ext.jpg', caption: 'FIG. 04 — GUSTAVO PIÑERO «SIMULACRO»: TRÍPTICO EXTERIOR' },
+      { src: 'images/usina/usina-05-pinero-int.jpg', caption: 'FIG. 05 — GUSTAVO PIÑERO «SIMULACRO»: CATÁLOGO DE ESCULTURAS INTERIOR' }
+    ];
+
+    let currentIdx = 0;
+
+    function openLightbox(index) {
+      currentIdx = index;
+      updateLightbox();
+      document.getElementById('lightbox').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function closeLightboxOnBg(e) {
+      if (e.target.id === 'lightbox') closeLightbox();
+    }
+
+    function stepLightbox(dir) {
+      currentIdx = (currentIdx + dir + slides.length) % slides.length;
+      updateLightbox();
+    }
+
+    function updateLightbox() {
+      const item = slides[currentIdx];
+      document.getElementById('lightbox-img').src = item.src;
+      document.getElementById('lightbox-img').alt = item.caption;
+      document.getElementById('lightbox-caption').textContent = item.caption;
+      document.getElementById('lightbox-counter').textContent = `0${currentIdx + 1} / 0${slides.length}`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const lb = document.getElementById('lightbox');
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') stepLightbox(1);
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+    });
+  </script>
+
+</body>
+</html>
